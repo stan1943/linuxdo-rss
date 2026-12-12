@@ -7,678 +7,447 @@
     <language>zh-CN</language>
     <atom:link href="https://linux.do/c/welfare/36.rss" rel="self" type="application/rss+xml" />
     <atom:link href="https://linux.do/c/welfare/36.md" rel="alternate" type="text/markdown" />
-      <lastBuildDate>Thu, 10 Dec 2026 02:28:19 +0000</lastBuildDate>
+      <lastBuildDate>Sat, 12 Dec 2026 02:44:46 +0000</lastBuildDate>
         <item>
-          <title>Google One没法使用学生优惠的深入探究（实测解决）</title>
-          <dc:creator><![CDATA[elitever]]></dc:creator>
+          <title>Emby停服更新，预计三天左右恢复</title>
+          <dc:creator><![CDATA[RuiZi]]></dc:creator>
           <category>福利羊毛</category>
           <description><![CDATA[
-            <p>之前我发过帖子针对于Google One没法使用学生优惠的解决办法，详见<a href="https://linux.do/t/topic/3303269" class="inline-onebox">Google One没法使用学生优惠的解决办法（实测通过）</a>，基本上解决了大部分的情形，但是个别网友私信我说按照方法操作后还是显示“<strong>此账号不满足资格条件，无法使用面向学生的 Google AI Pro 和 YouTube Premium</strong>”，当时我确实没遇到这个问题，也不知道原因到底出在哪儿，今天在帮助处理同事的一个号时遇到了这种情况，按照前面方法处理之后访问<a href="https://one.google.com/ai-student" rel="noopener nofollow ugc">https://one.google.com/ai-student</a>，依然显示如下图：<br>
-</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/b/f/3/bf379f231f401d9d14e5ea19e798a95575d851c9.png" data-download-href="/uploads/short-url/rhAmFy5OVd2VeGRL5PbIp1aZ2AN.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/b/f/3/bf379f231f401d9d14e5ea19e798a95575d851c9_2_690x303.png" alt="image" data-base62-sha1="rhAmFy5OVd2VeGRL5PbIp1aZ2AN" width="690" height="303" srcset="https://cdn3.ldstatic.com/optimized/4X/b/f/3/bf379f231f401d9d14e5ea19e798a95575d851c9_2_690x303.png, https://cdn3.ldstatic.com/optimized/4X/b/f/3/bf379f231f401d9d14e5ea19e798a95575d851c9_2_1035x454.png 1.5x, https://cdn3.ldstatic.com/original/4X/b/f/3/bf379f231f401d9d14e5ea19e798a95575d851c9.png 2x" data-dominant-color="F6F7F7"></a></div><br>
-我查看年龄显示也是满足18周岁以上：<br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/0/f/d/0fd9fc89f60f987feff851184b481332baf6f97b.png" data-download-href="/uploads/short-url/2gec9b8V2eymVOzcsszsEFvNRP5.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/original/4X/0/f/d/0fd9fc89f60f987feff851184b481332baf6f97b.png" alt="image" data-base62-sha1="2gec9b8V2eymVOzcsszsEFvNRP5" width="690" height="100" data-dominant-color="FCEDED"></a></div><br>
-然后点击生日进入之后找到了原因：<br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/4/b/a/4ba7a79270bf6d77c8724fc8179b27546722e625.png" data-download-href="/uploads/short-url/aNh0wUjX31GdvxXhS4Hjim7y1qR.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/4/b/a/4ba7a79270bf6d77c8724fc8179b27546722e625_2_690x293.png" alt="image" data-base62-sha1="aNh0wUjX31GdvxXhS4Hjim7y1qR" width="690" height="293" srcset="https://cdn3.ldstatic.com/optimized/4X/4/b/a/4ba7a79270bf6d77c8724fc8179b27546722e625_2_690x293.png, https://cdn3.ldstatic.com/optimized/4X/4/b/a/4ba7a79270bf6d77c8724fc8179b27546722e625_2_1035x439.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/4/b/a/4ba7a79270bf6d77c8724fc8179b27546722e625_2_1380x586.png 2x" data-dominant-color="F7F7F9"></a></div><br>
-原因出在“<strong>您的年龄未经确认</strong>”，点击去之后进行验证即可通过：<br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/8/5/a/85a450892521c104ad37ddee51c2ebd016dd8762.png" data-download-href="/uploads/short-url/j4fxQFLScyrgXX4I0IJjDnynzkS.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/8/5/a/85a450892521c104ad37ddee51c2ebd016dd8762_2_690x318.png" alt="image" data-base62-sha1="j4fxQFLScyrgXX4I0IJjDnynzkS" width="690" height="318" srcset="https://cdn3.ldstatic.com/optimized/4X/8/5/a/85a450892521c104ad37ddee51c2ebd016dd8762_2_690x318.png, https://cdn3.ldstatic.com/optimized/4X/8/5/a/85a450892521c104ad37ddee51c2ebd016dd8762_2_1035x477.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/8/5/a/85a450892521c104ad37ddee51c2ebd016dd8762_2_1380x636.png 2x" data-dominant-color="F4F6F9"></a></div><br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/2/4/7/2479e77304094d1e0adab9cca0ea066330d980ee.png" data-download-href="/uploads/short-url/5cGmLL6qGlpXOjQnsy8RSz6ZCGi.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/2/4/7/2479e77304094d1e0adab9cca0ea066330d980ee_2_493x500.png" alt="image" data-base62-sha1="5cGmLL6qGlpXOjQnsy8RSz6ZCGi" width="493" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/2/4/7/2479e77304094d1e0adab9cca0ea066330d980ee_2_493x500.png, https://cdn3.ldstatic.com/original/4X/2/4/7/2479e77304094d1e0adab9cca0ea066330d980ee.png 1.5x, https://cdn3.ldstatic.com/original/4X/2/4/7/2479e77304094d1e0adab9cca0ea066330d980ee.png 2x" data-dominant-color="F5F5F5"></a></div><br>
-随便选择其中任一方式验证即可，<br>
-然后再访问<a href="https://one.google.com/ai-student?g1_landing_page=75" rel="noopener nofollow ugc">https://one.google.com/ai-student?g1_landing_page=75</a>，即显示如下：<br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/1/d/7/1d7c6da67ea96afa6cde6c9d8fd1b449d127ffce.png" data-download-href="/uploads/short-url/4cQqQOajh3HfFIjz4E5RWZSYEhM.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/1/d/7/1d7c6da67ea96afa6cde6c9d8fd1b449d127ffce_2_690x433.png" alt="image" data-base62-sha1="4cQqQOajh3HfFIjz4E5RWZSYEhM" width="690" height="433" srcset="https://cdn3.ldstatic.com/optimized/4X/1/d/7/1d7c6da67ea96afa6cde6c9d8fd1b449d127ffce_2_690x433.png, https://cdn3.ldstatic.com/optimized/4X/1/d/7/1d7c6da67ea96afa6cde6c9d8fd1b449d127ffce_2_1035x649.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/1/d/7/1d7c6da67ea96afa6cde6c9d8fd1b449d127ffce_2_1380x866.png 2x" data-dominant-color="EFF2F7"></a></div><p></p>
-            <p><small>1 个帖子 - 1 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333880">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3333880</link>
-          <pubDate>Thu, 10 Dec 2026 02:28:19 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333880</guid>
-          <source url="https://linux.do/t/topic/3333880.rss">Google One没法使用学生优惠的深入探究（实测解决）</source>
-        </item>
-        <item>
-          <title>闲来无事，发个红包</title>
-          <dc:creator><![CDATA[Kayilin]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <iframe src="https://linux.do/apps/01a19ba5-b9d2-766f-9fb9-b7eddc10e0c7?embed_mode=true&amp;hb=d028bb07-d0f0-467a-b56a-632698bf0cd3" width="100%" height="700" frameborder="0" allow="fullscreen; clipboard-write" allowfullscreen=""></iframe>
-来了一个月了，我将发出我一半的积分，各位佬友周四愉快！
-            <p><small>4 个帖子 - 4 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333856">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3333856</link>
-          <pubDate>Thu, 10 Dec 2026 02:26:01 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333856</guid>
-          <source url="https://linux.do/t/topic/3333856.rss">闲来无事，发个红包</source>
-        </item>
-        <item>
-          <title>codex-aeon反代的gpt-6.2-astra</title>
-          <dc:creator><![CDATA[biliee]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <p>一个人用不完，先放5个key出来</p><aside class="onebox allowlistedgeneric" data-onebox-src="https://cdk.linux.do/receive/3d6dc451-2e6b-417c-b2b1-d2b559c2d1dd">
-  <header class="source">
-      <img src="https://cdk.linux.do/favicon.ico" class="site-icon" alt="" width="48" height="48">
-
-      <a href="https://cdk.linux.do/receive/3d6dc451-2e6b-417c-b2b1-d2b559c2d1dd" target="_blank" rel="noopener">cdk.linux.do</a>
-  </header>
-
-  <article class="onebox-body">
-    
-
-<h3><a href="https://cdk.linux.do/receive/3d6dc451-2e6b-417c-b2b1-d2b559c2d1dd" target="_blank" rel="noopener">LINUX DO CDK</a></h3>
-
-  <p>Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单</p>
-
-
-  </article>
-
-  <div class="onebox-metadata">
-    
-    
+            <aside class="quote quote-modified" data-post="1" data-topic="3073034">
+  <div class="title">
+    <div class="quote-controls"></div>
+    <img alt="" width="24" height="24" src="https://cdn.ldstatic.com/user_avatar/linux.do/hubc/48/3033132_2.png" class="avatar">
+    <div class="quote-title__text-content">
+      <a href="https://linux.do/t/topic/3073034">[满了]云栖 Emby 站内开放</a> <a class="badge-category__wrapper " href="https://linux.do/c/welfare/36"><span data-category-id="36" style="--category-badge-color: #E45735; --category-badge-text-color: #FFFFFF;" data-drop-close="true" class="badge-category --style-icon "><svg class="fa d-icon svg-icon svg-node" aria-hidden="true"><svg id="piggy-bank" viewBox="0 0 576 512" overflow="visible">
+  <path d="M288-32a96 96 0 1 1 0 192 96 96 0 1 1 0-192zM48 304c0-70.1 47-131.4 117.1-164.9 25.3 41.3 70.9 68.9 122.9 68.9 55.7 0 104.1-31.7 128-78 15.8-11.3 35.1-18 56-18l19.5 0c10.4 0 18 9.8 15.5 19.9l-17.1 68.3c9.9 12.4 18.2 25.7 24.4 39.8l21.7 0c13.3 0 24 10.7 24 24l0 112c0 13.3-10.7 24-24 24l-40 0c-16.5 22-38.5 39.6-64 50.7l0 29.3c0 17.7-14.3 32-32 32l-33 0c-14.3 0-26.8-9.5-30.8-23.2l-7.1-24.8-82.3 0-7.1 24.8C235.8 502.5 223.3 512 209 512l-33 0c-17.7 0-32-14.3-32-32l0-29.3C87.5 426 48 369.6 48 304zm376 16a24 24 0 1 0 0-48 24 24 0 1 0 0 48z"></path>
+</svg></svg>
+<span class="badge-category__name">福利羊毛</span></span></a>
+    </div>
   </div>
+  <blockquote>
+    <a name="p-24024098-h-1" class="anchor" href="https://linux.do#p-24024098-h-1" aria-label="标题链接"></a>本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容：
 
-  <div style="clear: both"></div>
+我的项目是免费使用的，无收费（变相收费、赞助）部分： 是
+我的帖子已经打上 <a class="hashtag-cooked" href="https://linux.do/tag/1515-tag/1515" data-type="tag" data-slug="公益推广" data-id="1515" data-style-type="icon" data-icon="tag" data-ref="公益推广::tag"><span class="hashtag-icon-placeholder"><svg class="fa d-icon d-icon-square-full svg-icon svg-node"><use href="#square-full"></use></svg></span>公益推广</a> 标签： 是
+我的项目属于个人项目，与公司或商业机构无关： 是
+我的项目不存在QQ、TG等群组引流： 是
+我的项目不存在非运营必要的网站引流： 是
+我的项目不存在为他人推广、AFF： 是
+我的项目无关联的商业项目： 是
+我的站点存在登录，并已接…
+  </blockquote>
 </aside>
 
-            <p><small>6 个帖子 - 6 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333847">阅读完整话题</a></p>
+<p>停服升级一下，后续起播可能没有现在快了，谷歌盘容量被占满，需要更换strm的方式，预计三天左右，暂定于周二恢复，届时周二晚上会放一批名额出来，望周知</p>
+            <p><small>7 个帖子 - 6 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3346880">阅读完整话题</a></p>
           ]]></description>
-          <link>https://linux.do/t/topic/3333847</link>
-          <pubDate>Thu, 10 Dec 2026 02:25:08 +0000</pubDate>
+          <link>https://linux.do/t/topic/3346880</link>
+          <pubDate>Sat, 12 Dec 2026 02:44:46 +0000</pubDate>
           <discourse:topicPinned>No</discourse:topicPinned>
           <discourse:topicClosed>No</discourse:topicClosed>
           <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333847</guid>
-          <source url="https://linux.do/t/topic/3333847.rss">codex-aeon反代的gpt-6.2-astra</source>
+          <guid isPermaLink="false">linux.do-topic-3346880</guid>
+          <source url="https://linux.do/t/topic/3346880.rss">Emby停服更新，预计三天左右恢复</source>
         </item>
         <item>
-          <title>送10个谷歌邮箱，每人一个，直接评论区抽（已无）恭喜前十位</title>
-          <dc:creator><![CDATA[EMODHB]]></dc:creator>
+          <title>[不可译词#12 - 254] 这次是「纪元」API 额度，同时再发一点邀请码</title>
+          <dc:creator><![CDATA[Aether_254 喵]]></dc:creator>
           <category>福利羊毛</category>
           <description><![CDATA[
-            <p>本人十几块一个买的，100%可以登录，人机验证要自己过一下，不建议改密码和2fa，自己先养一下，出问题本人不负责，自己拿去当小号用</p>
-            <p><small>86 个帖子 - 85 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333775">阅读完整话题</a></p>
+            <p><strong><a href="https://aeon.abnt.it" rel="noopener nofollow ugc">「纪元」API</a> 已进行公益推广，相关内容请移步<a href="https://linux.do/t/topic/3306526">「纪元」API 主帖</a></strong>。</p>
+<hr>
+<p>邀请码 10 LDC<br>
+<strong>原链接补货，此前已在 <a class="mention" href="https://linux.do/u/starryskymeow">@starryskymeow</a> 处兑换过的佬友请勿重复兑换。</strong><br>
+是昨天晚上补的</p>
+
+我确定我未注册过 <a href="https://linux.do/t/topic/3346790/1">（点击了解更多详细信息）</a>
+<hr>
+<p>你需要猜一个口令，口令是一段符合 hb.lafi.sh 红包站口令规则的内容。</p>
+<p>如果口令长度不足，用最后一位补足。例如：<code>辣鱼块</code> → <code>辣鱼块块块块</code>。</p>
+<p>你可以向我公开进行任意次提问，请注意你只能提问判断题或选择题，我会在 Boost 回答。</p>
+<p>特别地，当回答是或者否都不恰当时，我会考虑进行更详细的回复。</p>
+<p><strong>特别地，你应该控制提问的频率和质量，以避免大量提问带来的频繁刷帖</strong>。</p>
+<p>你可以随时尝试此红包的口令，当红包领完时，我会公开答案。</p>
+<p>这个口令是一个带包路径的 Java 类名（例如 <code>java.lang.RuntimeException</code>）。</p>
+<a href="https://hb.lafi.sh/%F0%9F%A7%A7/%E2%99%88%F0%9F%8E%82%F0%9F%8C%B4%F0%9F%A5%8E%F0%9F%8E%8D%F0%9F%8E%8E%F0%9F%A5%9C%F0%9F%AA%9F%E2%99%8C%F0%9F%A6%BB%F0%9F%9B%96%F0%9F%A5%B1%F0%9F%8C%B4%E2%98%95" rel="noopener nofollow ugc">
+<picture><source type="image/svg+xml" srcset="https://hb.lafi.sh/%F0%9F%A7%A7/%E2%99%88%F0%9F%8E%82%F0%9F%8C%B4%F0%9F%A5%8E%F0%9F%8E%8D%F0%9F%8E%8E%F0%9F%A5%9C%F0%9F%AA%9F%E2%99%8C%F0%9F%A6%BB%F0%9F%9B%96%F0%9F%A5%B1%F0%9F%8C%B4%E2%98%95/%F0%9F%96%BC%EF%B8%8F.svg 1x"><img width="300" height="400" alt="Aether_254 喵的红包：♈🎂🌴🥎🎍🎎🥜🪟♌🦻🛖🥱🌴☕"></picture>
+</a>
+            <p><small>24 个帖子 - 8 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3346790">阅读完整话题</a></p>
           ]]></description>
-          <link>https://linux.do/t/topic/3333775</link>
-          <pubDate>Thu, 10 Dec 2026 02:19:16 +0000</pubDate>
+          <link>https://linux.do/t/topic/3346790</link>
+          <pubDate>Sat, 12 Dec 2026 02:29:31 +0000</pubDate>
           <discourse:topicPinned>No</discourse:topicPinned>
           <discourse:topicClosed>No</discourse:topicClosed>
           <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333775</guid>
-          <source url="https://linux.do/t/topic/3333775.rss">送10个谷歌邮箱，每人一个，直接评论区抽（已无）恭喜前十位</source>
+          <guid isPermaLink="false">linux.do-topic-3346790</guid>
+          <source url="https://linux.do/t/topic/3346790.rss">[不可译词#12 - 254] 这次是「纪元」API 额度，同时再发一点邀请码</source>
         </item>
         <item>
-          <title>team母号价格大跳水，成品号两三块一个</title>
-          <dc:creator><![CDATA[liuhuahua]]></dc:creator>
+          <title>【皮皮智绘】生图公益站/支持NSFW/支持API</title>
+          <dc:creator><![CDATA[pipiwang]]></dc:creator>
           <category>福利羊毛</category>
           <description><![CDATA[
-            <p><em>非贩卖帖</em><br>
-前天出了新的批量绑卡方案，长链也复活了<br>
-team贩子都是<strong>一卡多绑</strong>，母号带子号一起卖<br>
-互相压价，一块钱一个都有利润，批量注册free号探资格不用成本<br>
-一卡多绑不知道那天就炸了，上车注意安全<br>
-别买几十块钱的当<s>怨种</s> <img src="https://cdn.ldstatic.com/images/emoji/twemoji/laughing.png?v=16" title=":laughing:" class="emoji" alt=":laughing:" loading="lazy" width="20" height="20"></p>
-            <p><small>10 个帖子 - 10 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333752">阅读完整话题</a></p>
+            <h4><a name="p-25980515-h-1" class="anchor" href="https://linux.do#p-25980515-h-1" aria-label="标题链接"></a><strong>本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容：</strong></h4>
+<ul>
+<li><strong>我的项目是免费使用的，无收费（变相收费、赞助）部分：</strong> 是</li>
+<li><strong>我的帖子已经打上 <a class="hashtag-cooked" href="https://linux.do/tag/1515-tag/1515" data-type="tag" data-slug="公益推广" data-id="1515" data-style-type="icon" data-icon="tag" data-ref="公益推广::tag"><span class="hashtag-icon-placeholder"><svg class="fa d-icon d-icon-square-full svg-icon svg-node"><use href="#square-full"></use></svg></span><span>公益推广</span></a> 标签：</strong> 是</li>
+<li><strong>我的项目属于个人项目，与公司或商业机构无关：</strong> 是</li>
+<li><strong>我的项目不存在QQ、TG等群组引流：</strong> 是</li>
+<li><strong>我的项目不存在非运营必要的网站引流：</strong> 是</li>
+<li><strong>我的项目不存在为他人推广、AFF：</strong> 是</li>
+<li><strong>我的项目无关联的商业项目：</strong> 是</li>
+<li><strong>我的站点存在登录，并已接入 LINUX DO Connect：</strong> 是</li>
+<li><strong>我帖子内的项目介绍，AI生成、润色内容部分已截图发出：</strong> 是</li>
+<li><strong>以上选择我承诺是永久有效的，接受社区和佬友监督：</strong> 是</li>
+</ul>
+<p><em>以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出</em><br>
+</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/e/3/9/e39cc45ed076a04ded122e817b09c36bab84b1ab.jpeg" data-download-href="/uploads/short-url/wtyfYzJaxYTan5Vk0JRuhavCRgT.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/e/3/9/e39cc45ed076a04ded122e817b09c36bab84b1ab_2_690x342.jpeg" alt="image" data-base62-sha1="wtyfYzJaxYTan5Vk0JRuhavCRgT" width="690" height="342" srcset="https://cdn3.ldstatic.com/optimized/4X/e/3/9/e39cc45ed076a04ded122e817b09c36bab84b1ab_2_690x342.jpeg, https://cdn3.ldstatic.com/optimized/4X/e/3/9/e39cc45ed076a04ded122e817b09c36bab84b1ab_2_1035x513.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/e/3/9/e39cc45ed076a04ded122e817b09c36bab84b1ab_2_1380x684.jpeg 2x" data-dominant-color="F8FAF3"></a></div><p></p>
+<p>生图网站地址：<a href="https://pipiwangcom.com/" rel="noopener nofollow ugc">https://pipiwangcom.com/</a><br>
+AI模型公益站地址：<a href="https://ai.pipiwangcom.com/" rel="noopener nofollow ugc">https://ai.pipiwangcom.com/</a></p>
+<p>特别说明:<br>
+1.支持GPT，grok生图，支持文生图，图改图(NSFW不支持图改图）<br>
+2.图片保存7天，视频保存3天。<br>
+3.支持L站青春版（需要等级大于2）<br>
+4.支持LDC充值，请使用多少充多少，避免纠纷。<br>
+5.L3等级用户无需邀请码可以登录使用。<br>
+6.模型公益站当前支持deepseek-v4.1-flash-10-17，Grok4.7/4.6/4.5/4.2（搜索模型）<br>
+<strong>注：模型公益站余额只能通过生图站兑换（请在生图站的”积分中心“页面进行互换），纯公益不提供任何技术支持，模型公益站需要先通过生图公益站注册才可以登录。</strong><br>
+注册码：LD-122F1C-D9F1C9-07ADB3-20FD57（可注册50个）</p>
+            <p><small>21 个帖子 - 21 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3346614">阅读完整话题</a></p>
           ]]></description>
-          <link>https://linux.do/t/topic/3333752</link>
-          <pubDate>Thu, 10 Dec 2026 02:16:47 +0000</pubDate>
+          <link>https://linux.do/t/topic/3346614</link>
+          <pubDate>Sat, 12 Dec 2026 01:50:38 +0000</pubDate>
           <discourse:topicPinned>No</discourse:topicPinned>
           <discourse:topicClosed>No</discourse:topicClosed>
           <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333752</guid>
-          <source url="https://linux.do/t/topic/3333752.rss">team母号价格大跳水，成品号两三块一个</source>
+          <guid isPermaLink="false">linux.do-topic-3346614</guid>
+          <source url="https://linux.do/t/topic/3346614.rss">【皮皮智绘】生图公益站/支持NSFW/支持API</source>
         </item>
         <item>
-          <title>1号开通的0元Kiro Pro也补送了10000点credit</title>
-          <dc:creator><![CDATA[xffdffv]]></dc:creator>
+          <title>汇丰蓝狮子满300减30</title>
+          <dc:creator><![CDATA[lwray]]></dc:creator>
           <category>福利羊毛</category>
           <description><![CDATA[
-            <p>佬友们快去看看，亚马逊真大气，来送温暖了。注意有效期只有五十几天</p>
-<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/2/9/2/2924dacb8172081a8c7fd5c1ace85de4132c6974.jpeg" data-download-href="/uploads/short-url/5RYxiq1NuJU1XNPmAZiI4viTzP6.jpeg?dl=1" title="CleanShot 2026-12-10 at 10.24.18" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/2/9/2/2924dacb8172081a8c7fd5c1ace85de4132c6974_2_690x125.jpeg" alt="CleanShot 2026-12-10 at 10.24.18" data-base62-sha1="5RYxiq1NuJU1XNPmAZiI4viTzP6" width="690" height="125" srcset="https://cdn3.ldstatic.com/optimized/4X/2/9/2/2924dacb8172081a8c7fd5c1ace85de4132c6974_2_690x125.jpeg, https://cdn3.ldstatic.com/optimized/4X/2/9/2/2924dacb8172081a8c7fd5c1ace85de4132c6974_2_1035x187.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/2/9/2/2924dacb8172081a8c7fd5c1ace85de4132c6974_2_1380x250.jpeg 2x" data-dominant-color="6749A1"></a></div><p></p>
-<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/1/f/0/1f03eb9868ee3447933aed99b97cab0eb597f12c.png" data-download-href="/uploads/short-url/4qncrMuNBXLOW39NutHVQLjOZwU.png?dl=1" title="CleanShot 2026-12-10 at 10.24.55" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/1/f/0/1f03eb9868ee3447933aed99b97cab0eb597f12c_2_690x60.png" alt="CleanShot 2026-12-10 at 10.24.55" data-base62-sha1="4qncrMuNBXLOW39NutHVQLjOZwU" width="690" height="60" srcset="https://cdn3.ldstatic.com/optimized/4X/1/f/0/1f03eb9868ee3447933aed99b97cab0eb597f12c_2_690x60.png, https://cdn3.ldstatic.com/optimized/4X/1/f/0/1f03eb9868ee3447933aed99b97cab0eb597f12c_2_1035x90.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/1/f/0/1f03eb9868ee3447933aed99b97cab0eb597f12c_2_1380x120.png 2x" data-dominant-color="F0EFF2"></a></div><p></p>
-            <p><small>13 个帖子 - 9 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333727">阅读完整话题</a></p>
+            <p>用港卡汇丰蓝狮子早上可能刷优惠满300-30，还有8块的手续费，我充的话费已经到了</p>
+            <p><small>18 个帖子 - 8 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3346516">阅读完整话题</a></p>
           ]]></description>
-          <link>https://linux.do/t/topic/3333727</link>
-          <pubDate>Thu, 10 Dec 2026 02:14:30 +0000</pubDate>
+          <link>https://linux.do/t/topic/3346516</link>
+          <pubDate>Sat, 12 Dec 2026 01:23:04 +0000</pubDate>
           <discourse:topicPinned>No</discourse:topicPinned>
           <discourse:topicClosed>No</discourse:topicClosed>
           <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333727</guid>
-          <source url="https://linux.do/t/topic/3333727.rss">1号开通的0元Kiro Pro也补送了10000点credit</source>
+          <guid isPermaLink="false">linux.do-topic-3346516</guid>
+          <source url="https://linux.do/t/topic/3346516.rss">汇丰蓝狮子满300减30</source>
         </item>
         <item>
-          <title>上海联通开通0元70G</title>
-          <dc:creator><![CDATA[remix]]></dc:creator>
+          <title>想收点数码废纸</title>
+          <dc:creator><![CDATA[醒梦]]></dc:creator>
           <category>福利羊毛</category>
           <description><![CDATA[
-            <p>直接app找客服：<br>
-你好，我要办理上海联通0元70G流量业务</p>
-            <p><small>26 个帖子 - 17 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333645">阅读完整话题</a></p>
+            <p>万120求电脑，笔记本，显示器，硬盘，显卡废纸，不要手机<br>
+万150求相机镜头大疆废纸<img src="https://cdn.ldstatic.com/images/emoji/twemoji/sob.png?v=16" title=":sob:" class="emoji" alt=":sob:" loading="lazy" width="20" height="20">，要几万，几百块钱帮你回血</p>
+            <p><small>2 个帖子 - 1 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3346487">阅读完整话题</a></p>
           ]]></description>
-          <link>https://linux.do/t/topic/3333645</link>
-          <pubDate>Thu, 10 Dec 2026 02:04:24 +0000</pubDate>
+          <link>https://linux.do/t/topic/3346487</link>
+          <pubDate>Sat, 12 Dec 2026 01:13:34 +0000</pubDate>
           <discourse:topicPinned>No</discourse:topicPinned>
           <discourse:topicClosed>No</discourse:topicClosed>
           <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333645</guid>
-          <source url="https://linux.do/t/topic/3333645.rss">上海联通开通0元70G</source>
+          <guid isPermaLink="false">linux.do-topic-3346487</guid>
+          <source url="https://linux.do/t/topic/3346487.rss">想收点数码废纸</source>
         </item>
         <item>
-          <title>12.10继续freeGPT</title>
-          <dc:creator><![CDATA[十七是大肥猫]]></dc:creator>
+          <title>🎁 免费兑换话费｜三大运营商积分福利（短信貌似只有联通行 其他的可以在公众号寻找）</title>
+          <dc:creator><![CDATA[許諾]]></dc:creator>
           <category>福利羊毛</category>
           <description><![CDATA[
-            <aside class="onebox allowlistedgeneric" data-onebox-src="https://cdk.linux.do/receive/823f0f3e-9235-4703-a351-7fae7e385147">
-  <header class="source">
-      <img src="https://cdk.linux.do/favicon.ico" class="site-icon" alt="" width="48" height="48">
-
-      <a href="https://cdk.linux.do/receive/823f0f3e-9235-4703-a351-7fae7e385147" target="_blank" rel="noopener">cdk.linux.do</a>
-  </header>
-
-  <article class="onebox-body">
-    
-
-<h3><a href="https://cdk.linux.do/receive/823f0f3e-9235-4703-a351-7fae7e385147" target="_blank" rel="noopener">LINUX DO CDK</a></h3>
-
-  <p>Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单</p>
-
-
-  </article>
-
-  <div class="onebox-metadata">
-    
-    
-  </div>
-
-  <div style="clear: both"></div>
-</aside>
-<p><strong>正常用，额度不够的，可带key私我加额度</strong><br>
-站点地址：<a href="https://gpt4c.552500.xyz/" rel="noopener nofollow ugc">https://gpt4c.552500.xyz</a><br>
-单key：额度为对话50次+50次生图（支持api调用）限制并发4<br>
-（领取的尽快使用！） 支持模型：2.5系列、2.6系列（支持png、gif、svg等）<br>
-站点使用Amsterdam+cf隧道连接，使用外网更稳定！<br>
-提醒：<br>
-<strong>对话有一点点上下文记忆，画图没有上下文记忆（也就是需要具体的生图提示词）</strong></p>
-<p>暂时稳定不修bug了，专心去研究banana3渠道，能搞出来的话公益给大家玩玩<br>
-不过量可能不多，号池的成本有点大，而且还可能影响一些中转卖钱的，这个渠道算是比较稳定所以不打算公布出来了，怕被搞，1k成本预计在0.01/张左右，也不要私我要渠道的问题了，昨天再多问的了，也有好心的佬想一起维护，等我搞定注册机再看吧，2api不是难点</p>
-            <p><small>10 个帖子 - 8 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333644">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3333644</link>
-          <pubDate>Thu, 10 Dec 2026 02:04:23 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333644</guid>
-          <source url="https://linux.do/t/topic/3333644.rss">12.10继续freeGPT</source>
-        </item>
-        <item>
-          <title>股票基金ETF免五证券开户，周四抽键盘迈从 Ace 68 V2。【富敌可国】</title>
-          <dc:creator><![CDATA[大笑脸开户]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <h1><a name="p-25888810-ace-68-v2-1" class="anchor" href="https://linux.do#p-25888810-ace-68-v2-1" aria-label="标题链接"></a><strong>奖品详情：迈从 Ace 68 V2键盘一把</strong></h1>
-<p>感谢L站，感谢各位佬的参与支持，祝大家一帆风顺，步步高升！</p>
-<blockquote>
-<p>参与方式：在本贴下随意回复<br>
-活动时间：截止时间：12.12号晚上12点 &gt;<br>
-抽奖规则： 使用<a href="https://lottery.linux.do/">官方抽奖工具</a>随机抽取中奖者。</p>
-<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/b/2/5/b251715f263658eea35ce35b4674f9e4a2599a7e.jpeg" data-download-href="/uploads/short-url/prttM75Rg255KguJBlBGYkIRD9s.jpeg?dl=1" title="键盘" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/b/2/5/b251715f263658eea35ce35b4674f9e4a2599a7e_2_250x250.jpeg" alt="键盘" data-base62-sha1="prttM75Rg255KguJBlBGYkIRD9s" width="250" height="250" srcset="https://cdn3.ldstatic.com/optimized/4X/b/2/5/b251715f263658eea35ce35b4674f9e4a2599a7e_2_250x250.jpeg, https://cdn3.ldstatic.com/optimized/4X/b/2/5/b251715f263658eea35ce35b4674f9e4a2599a7e_2_375x375.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/b/2/5/b251715f263658eea35ce35b4674f9e4a2599a7e_2_500x500.jpeg 2x" data-dominant-color="797C93"></a></div><p></p>
-</blockquote>
-<h1><a name="p-25888810-h-15-2" class="anchor" href="https://linux.do#p-25888810-h-15-2" aria-label="标题链接"></a><strong>大笑脸万1免5开户</strong></h1>
-<p>专业a股低佣券商开户，开户和推荐朋友都有红包！</p>
-<h3><a name="p-25888810-h-3" class="anchor" href="https://linux.do#p-25888810-h-3" aria-label="标题链接"></a><strong>券商推荐</strong></h3>
-<blockquote>
-<p>银河证券：ETF万0.5免5【etf费率最低，打新，纳指，宽基，逆回购1折，新手必备】<br>
-国泰海通：ETF万0.5免5【etf费率低，头部券商】<br>
-KK证券 ： 万 0.854 免 5 【低门槛股票 etf 双免 5,国企券商】<br>
-光大证券： 万 1 免 5 【低门槛股票 etf 双免 5,龙头券商】<br>
-东北证券： 万 0.641 免 5 【国企券商，股票 etf 费率都很低】<br>
-国信证券： 万 0.851 免 5 【头部龙头券商，综合费率也很低】</p>
-</blockquote>
-<h3><a name="p-25888810-h-4" class="anchor" href="https://linux.do#p-25888810-h-4" aria-label="标题链接"></a><strong>联系方式</strong></h3>
-<p>我的网站随时更新免5券商<a href="https://www.daxiaolian.cn/" rel="noopener nofollow ugc">https://www.daxiaolian.cn/</a></p>
-<p>开户企业微信<br>
-</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/c/7/3/c73f1ecf3921fd82f1480d05ed024ef11c258513.png" data-download-href="/uploads/short-url/sqCfAapwWaxdWwmCBVzYagdp4XN.png?dl=1" title="林星的" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/c/7/3/c73f1ecf3921fd82f1480d05ed024ef11c258513_2_255x375.png" alt="林星的" data-base62-sha1="sqCfAapwWaxdWwmCBVzYagdp4XN" width="255" height="375" srcset="https://cdn3.ldstatic.com/optimized/4X/c/7/3/c73f1ecf3921fd82f1480d05ed024ef11c258513_2_255x375.png, https://cdn3.ldstatic.com/optimized/4X/c/7/3/c73f1ecf3921fd82f1480d05ed024ef11c258513_2_382x562.png 1.5x, https://cdn3.ldstatic.com/original/4X/c/7/3/c73f1ecf3921fd82f1480d05ed024ef11c258513.png 2x" data-dominant-color="599EE4"></a></div><p></p>
-<p>有任何券商问题可以在评论区问我，我看到会回复</p>
-            <p><small>40 个帖子 - 39 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333641">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3333641</link>
-          <pubDate>Thu, 10 Dec 2026 02:03:53 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333641</guid>
-          <source url="https://linux.do/t/topic/3333641.rss">股票基金ETF免五证券开户，周四抽键盘迈从 Ace 68 V2。【富敌可国】</source>
-        </item>
-        <item>
-          <title>有没有实付开gemini pro的</title>
-          <dc:creator><![CDATA[Jynxen]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <p>预算70RMB左右，带质保的，可以私聊我</p>
-            <p><small>6 个帖子 - 4 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333591">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3333591</link>
-          <pubDate>Thu, 10 Dec 2026 01:57:37 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333591</guid>
-          <source url="https://linux.do/t/topic/3333591.rss">有没有实付开gemini pro的</source>
-        </item>
-        <item>
-          <title>哈基米反重力最快解封 方法分享</title>
-          <dc:creator><![CDATA[DISEEEEE]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <p>之前哈基米因为频繁切换ip 被封禁了，之前appeal 了一周都没解封，中间也尝试过给Patrick 发私信然后并没有什么用。</p>
-<p>昨天朋友分享了一个方法，直接给Rody Davis 发，直接当场解封…</p>
-<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/3/5/2/352bcfc2a1444e4132d3a4b4cc91aae783837d38.jpeg" data-download-href="/uploads/short-url/7AnaEiZv6H13wDn6GcZiIUCuwCk.jpeg?dl=1" title="a3dc6a96d18da664306a1e8d77200fdd" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/3/5/2/352bcfc2a1444e4132d3a4b4cc91aae783837d38_2_230x500.jpeg" alt="a3dc6a96d18da664306a1e8d77200fdd" data-base62-sha1="7AnaEiZv6H13wDn6GcZiIUCuwCk" width="230" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/3/5/2/352bcfc2a1444e4132d3a4b4cc91aae783837d38_2_230x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/3/5/2/352bcfc2a1444e4132d3a4b4cc91aae783837d38_2_345x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/3/5/2/352bcfc2a1444e4132d3a4b4cc91aae783837d38_2_460x1000.jpeg 2x" data-dominant-color="DDE9F0"></a></div><p></p>
-            <p><small>5 个帖子 - 3 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333588">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3333588</link>
-          <pubDate>Thu, 10 Dec 2026 01:57:19 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333588</guid>
-          <source url="https://linux.do/t/topic/3333588.rss">哈基米反重力最快解封 方法分享</source>
-        </item>
-        <item>
-          <title>招商银行体验金，累计可领取9w元体验金</title>
-          <dc:creator><![CDATA[zgzgz]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <p>先看战果<br>
-</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/b/c/7/bc7bc28f1c137ec26087dd850dc1d7c8bf728b6a.jpeg" data-download-href="/uploads/short-url/qToUYGCaLfhPcDbd3mef1GWqMyu.jpeg?dl=1" title="0cb41859507fd3b6c4c3603f66637768" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/b/c/7/bc7bc28f1c137ec26087dd850dc1d7c8bf728b6a_2_227x499.jpeg" alt="0cb41859507fd3b6c4c3603f66637768" data-base62-sha1="qToUYGCaLfhPcDbd3mef1GWqMyu" width="227" height="499" srcset="https://cdn3.ldstatic.com/optimized/4X/b/c/7/bc7bc28f1c137ec26087dd850dc1d7c8bf728b6a_2_227x499.jpeg, https://cdn3.ldstatic.com/optimized/4X/b/c/7/bc7bc28f1c137ec26087dd850dc1d7c8bf728b6a_2_340x748.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/b/c/7/bc7bc28f1c137ec26087dd850dc1d7c8bf728b6a_2_454x998.jpeg 2x" data-dominant-color="F3DCDD"></a></div><br>
-扫码二维码就可以砸金蛋领取体验金，有几个需要做一下关注/加自选/评论的任务，不复杂，都很快<br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/0/9/b/09b8a3fc29cee8d2d8d3dfd19a25f9f328d59192.jpeg" data-download-href="/uploads/short-url/1nZT2N8mU7m3cIMExiwMtsNmRUe.jpeg?dl=1" title="dd6e984ce38f3485dee4f236b91ca2d6" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/original/4X/0/9/b/09b8a3fc29cee8d2d8d3dfd19a25f9f328d59192.jpeg" alt="dd6e984ce38f3485dee4f236b91ca2d6" data-base62-sha1="1nZT2N8mU7m3cIMExiwMtsNmRUe" width="300" height="266"></a></div><br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/a/f/f/affc4f2aaa707190eb0bb30bcaf1b5ba8835fae3.jpeg" data-download-href="/uploads/short-url/p6Q7THbtTi3S4Qf5hduhpd4RLLd.jpeg?dl=1" title="4b0a278831fdce693b0fdbbba01c3a2d" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/original/4X/a/f/f/affc4f2aaa707190eb0bb30bcaf1b5ba8835fae3.jpeg" alt="4b0a278831fdce693b0fdbbba01c3a2d" data-base62-sha1="p6Q7THbtTi3S4Qf5hduhpd4RLLd" width="319" height="289"></a></div><br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/f/6/9/f69825ee9a901675273bfeff4493ecf739a06a8e.jpeg" data-download-href="/uploads/short-url/zbtqT5rKwjkbWgssr9Xmn9S3XnE.jpeg?dl=1" title="e132f884ab6a12e63c1e05d1fae2a875" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/original/4X/f/6/9/f69825ee9a901675273bfeff4493ecf739a06a8e.jpeg" alt="e132f884ab6a12e63c1e05d1fae2a875" data-base62-sha1="zbtqT5rKwjkbWgssr9Xmn9S3XnE" width="374" height="359"></a></div><br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/c/3/2/c325a1fe2f769773a0c9e654549dec9799bf8155.jpeg" data-download-href="/uploads/short-url/rQlJxPsoYWKctUuAc1jQDVxzWIJ.jpeg?dl=1" title="3507b53bbb7d37f3735890e87beb5f2b" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/original/4X/c/3/2/c325a1fe2f769773a0c9e654549dec9799bf8155.jpeg" alt="3507b53bbb7d37f3735890e87beb5f2b" data-base62-sha1="rQlJxPsoYWKctUuAc1jQDVxzWIJ" width="362" height="363"></a></div><br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/1/5/7/15756fc857ad6438f78ac9e6830b547c52ae9bc4.jpeg" data-download-href="/uploads/short-url/33PDi6KT0gTcUzVreSlvk5WdCkY.jpeg?dl=1" title="4b0a32b2187a6eae4addcd439ca7d59f" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/original/4X/1/5/7/15756fc857ad6438f78ac9e6830b547c52ae9bc4.jpeg" alt="4b0a32b2187a6eae4addcd439ca7d59f" data-base62-sha1="33PDi6KT0gTcUzVreSlvk5WdCkY" width="301" height="267"></a></div><p></p>
-            <p><small>5 个帖子 - 4 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333551">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3333551</link>
-          <pubDate>Thu, 10 Dec 2026 01:52:09 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333551</guid>
-          <source url="https://linux.do/t/topic/3333551.rss">招商银行体验金，累计可领取9w元体验金</source>
-        </item>
-        <item>
-          <title>muse在香港开放，香港节点注册成功</title>
-          <dc:creator><![CDATA[tyros]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <p>刚才看到别人发muse在香港开放了，灵机一动就去注册了一番，没想到这么简单就成了，可供参考：</p>
-<p>使用网页代理： <a href="https://ip-info.com/web-proxy" class="inline-onebox" rel="noopener nofollow ugc">Free Web Proxy — Browse from Another Country | IP Info</a> 选择Hong Kong</p>
-<p>使用的邮箱：QQ邮箱（昨天我还在试，没注册成功，今天用香港节点成功了）</p>
-<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/9/0/c/90cd60fe427c817558e2da0dcede5ad94f3025ab.jpeg" data-download-href="/uploads/short-url/kEYMeuQYzkY7gOiQwveF69NUCEP.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/9/0/c/90cd60fe427c817558e2da0dcede5ad94f3025ab_2_690x396.jpeg" alt="image" data-base62-sha1="kEYMeuQYzkY7gOiQwveF69NUCEP" width="690" height="396" srcset="https://cdn3.ldstatic.com/optimized/4X/9/0/c/90cd60fe427c817558e2da0dcede5ad94f3025ab_2_690x396.jpeg, https://cdn3.ldstatic.com/optimized/4X/9/0/c/90cd60fe427c817558e2da0dcede5ad94f3025ab_2_1035x594.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/9/0/c/90cd60fe427c817558e2da0dcede5ad94f3025ab_2_1380x792.jpeg 2x" data-dominant-color="1D1D1F"></a></div><p></p>
-            <p><small>34 个帖子 - 28 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333523">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3333523</link>
-          <pubDate>Thu, 10 Dec 2026 01:47:35 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333523</guid>
-          <source url="https://linux.do/t/topic/3333523.rss">muse在香港开放，香港节点注册成功</source>
-        </item>
-        <item>
-          <title>河南电信每周四福利</title>
-          <dc:creator><![CDATA[Seven丶33]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <p>微信扫码每周四可领<br>
-</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/4/0/3/40394d1fa6525e92ea0c8785bfdb9bc93a427de6.jpeg" data-download-href="/uploads/short-url/9a9kbe12CIXrbbZ3O9oOvCInrD0.jpeg?dl=1" title="40a9e8a23b64ad6e577e4f0906159a85" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/4/0/3/40394d1fa6525e92ea0c8785bfdb9bc93a427de6_2_224x500.jpeg" alt="40a9e8a23b64ad6e577e4f0906159a85" data-base62-sha1="9a9kbe12CIXrbbZ3O9oOvCInrD0" width="224" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/4/0/3/40394d1fa6525e92ea0c8785bfdb9bc93a427de6_2_224x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/4/0/3/40394d1fa6525e92ea0c8785bfdb9bc93a427de6_2_336x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/4/0/3/40394d1fa6525e92ea0c8785bfdb9bc93a427de6_2_448x1000.jpeg 2x" data-dominant-color="DBB3A1"></a></div><br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/4/7/c/47c156a1464cde74bf6c973261b3eaa8c872f268.jpeg" data-download-href="/uploads/short-url/aeM7OnHFuXZGlaz3fpjfrq3C6q4.jpeg?dl=1" title="173d01c250a94a5b8f1d027b9f13c3a6" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/4/7/c/47c156a1464cde74bf6c973261b3eaa8c872f268_2_224x500.jpeg" alt="173d01c250a94a5b8f1d027b9f13c3a6" data-base62-sha1="aeM7OnHFuXZGlaz3fpjfrq3C6q4" width="224" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/4/7/c/47c156a1464cde74bf6c973261b3eaa8c872f268_2_224x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/4/7/c/47c156a1464cde74bf6c973261b3eaa8c872f268_2_336x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/4/7/c/47c156a1464cde74bf6c973261b3eaa8c872f268_2_448x1000.jpeg 2x" data-dominant-color="907770"></a></div><br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/5/7/d/57d9449276ea95377ec3200bc57d9048ff1b6d56.jpeg" data-download-href="/uploads/short-url/cx927m91S1YCA6JutmSCPU8j1jg.jpeg?dl=1" title="98fdb0b510d537db2f6088b66069e4f0" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/5/7/d/57d9449276ea95377ec3200bc57d9048ff1b6d56_2_224x500.jpeg" alt="98fdb0b510d537db2f6088b66069e4f0" data-base62-sha1="cx927m91S1YCA6JutmSCPU8j1jg" width="224" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/5/7/d/57d9449276ea95377ec3200bc57d9048ff1b6d56_2_224x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/5/7/d/57d9449276ea95377ec3200bc57d9048ff1b6d56_2_336x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/5/7/d/57d9449276ea95377ec3200bc57d9048ff1b6d56_2_448x1000.jpeg 2x" data-dominant-color="F6E8E6"></a></div><p></p>
-            <p><small>3 个帖子 - 2 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333488">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3333488</link>
-          <pubDate>Thu, 10 Dec 2026 01:42:30 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333488</guid>
-          <source url="https://linux.do/t/topic/3333488.rss">河南电信每周四福利</source>
-        </item>
-        <item>
-          <title>周四中国移动口令</title>
-          <dc:creator><![CDATA[新手小白]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <p>今日口令为【雪场踏雪行】，10点准时来抢吧！<br>
-佬们别忘记领了，蚊子肉也是肉啊** <img src="https://cdn.ldstatic.com/images/emoji/twemoji/rofl.png?v=16" title=":rofl:" class="emoji" alt=":rofl:" loading="lazy" width="20" height="20">**</p>
-            <p><small>9 个帖子 - 8 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333439">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3333439</link>
-          <pubDate>Thu, 10 Dec 2026 01:37:02 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333439</guid>
-          <source url="https://linux.do/t/topic/3333439.rss">周四中国移动口令</source>
-        </item>
-        <item>
-          <title>EMBY公益站-20个邀请码（302 115网盘服，需自备115 ck）</title>
-          <dc:creator><![CDATA[ashan]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <p>需要自己准备115网盘会员哦~<br>
-没有的铁子们，可以不用尝试了哦，把名额留给有需要的人~24h未使用激活码和绑定115会把名额再次轮放给其他有需要佬友哦~</p>
-<p>PS1：如果遇到不能播放，请检查ck是否过期<br>
-注册地址：<a href="https://rt.ashangg.top" rel="noopener nofollow ugc">https://rt.ashangg.top</a><br>
-emby地址：**<a href="https://emby02.ashangg.top" rel="noopener nofollow ugc">https://emby02.ashangg.top</a></p>
-<p>一、模式说明**</p>
-<p>Emby 影库基于115永V（主账号）秒传至用户自己的 115网盘+Srtm302打造</p>
-<p>自备115网盘：适合有 115 网盘且已开通 VIP 的用户选择，需绑定个人 115 Cookies</p>
-<p>二、维护 115 Cookie（核心步骤）<br>
-进入用户面板 → 账号设置</p>
-<p>在115 Cookie输入框粘贴自己的 115 Cookie（经过加密）</p>
-<p>点击保存 Cookie</p>
-<p>三、播放器配置<br>
-主机地址：Emby 服务器地址： <a href="https://emby02.ashangg.top" rel="noopener nofollow ugc">https://emby02.ashangg.top</a></p>
-<p>端口：443（部分播放器需手动填写）</p>
-<p>开启 https</p>
-<p>用户/密码：你注册的用户名 + 密码</p>
-<p>重要说明：仅支持播放器播放，不支持网页端直接播放</p>
-<p>播放器推荐：<br>
-安卓：yamby、网易爆米花、hills<br>
-苹果：infuse、网易爆米花、sen<br>
-win：Hills、小幻影视</p>
-<aside class="onebox allowlistedgeneric" data-onebox-src="https://cdk.linux.do/receive/5299af8f-aa6a-4fca-9ba4-f647afd0dc33">
-  <header class="source">
-      <img src="https://cdk.linux.do/favicon.ico" class="site-icon" alt="" width="48" height="48">
-
-      <a href="https://cdk.linux.do/receive/5299af8f-aa6a-4fca-9ba4-f647afd0dc33" target="_blank" rel="noopener">cdk.linux.do</a>
-  </header>
-
-  <article class="onebox-body">
-    
-
-<h3><a href="https://cdk.linux.do/receive/5299af8f-aa6a-4fca-9ba4-f647afd0dc33" target="_blank" rel="noopener">LINUX DO CDK</a></h3>
-
-  <p>Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单</p>
-
-
-  </article>
-
-  <div class="onebox-metadata">
-    
-    
-  </div>
-
-  <div style="clear: both"></div>
-</aside>
-
-            <p><small>22 个帖子 - 16 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333332">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3333332</link>
-          <pubDate>Thu, 10 Dec 2026 01:23:14 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333332</guid>
-          <source url="https://linux.do/t/topic/3333332.rss">EMBY公益站-20个邀请码（302 115网盘服，需自备115 ck）</source>
-        </item>
-        <item>
-          <title>今日阿里云安全助手聊天-随机掉落隐藏彩蛋-定制眼罩</title>
-          <dc:creator><![CDATA[宇宙一粒沙]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <p>第一回合就掉啦～今天是眼罩～佬们快冲～～<br>
-</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/6/c/e/6cefd3af67d30432fbd54d2e4b199135b77ef190.png" data-download-href="/uploads/short-url/fxHooQN3fXpInAsDkBde2jJqxNe.png?dl=1" title="a69022a89351c9c2d68a2ad48e846f5a" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/6/c/e/6cefd3af67d30432fbd54d2e4b199135b77ef190_2_689x385.png" alt="a69022a89351c9c2d68a2ad48e846f5a" data-base62-sha1="fxHooQN3fXpInAsDkBde2jJqxNe" width="689" height="385" srcset="https://cdn3.ldstatic.com/optimized/4X/6/c/e/6cefd3af67d30432fbd54d2e4b199135b77ef190_2_689x385.png, https://cdn3.ldstatic.com/optimized/4X/6/c/e/6cefd3af67d30432fbd54d2e4b199135b77ef190_2_1033x577.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/6/c/e/6cefd3af67d30432fbd54d2e4b199135b77ef190_2_1378x770.png 2x" data-dominant-color="FAFAFB"></a></div><br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/5/c/6/5c60fc6620dbeffebffcc5ba528d325542ce8eed.jpeg" data-download-href="/uploads/short-url/dbdIyCO1Lh19DKMpqj37H3HcKVT.jpeg?dl=1" title="e1e06ef8c3b58c13f6b8dbdb9990ecee" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/5/c/6/5c60fc6620dbeffebffcc5ba528d325542ce8eed_2_690x286.jpeg" alt="e1e06ef8c3b58c13f6b8dbdb9990ecee" data-base62-sha1="dbdIyCO1Lh19DKMpqj37H3HcKVT" width="690" height="286" srcset="https://cdn3.ldstatic.com/optimized/4X/5/c/6/5c60fc6620dbeffebffcc5ba528d325542ce8eed_2_690x286.jpeg, https://cdn3.ldstatic.com/optimized/4X/5/c/6/5c60fc6620dbeffebffcc5ba528d325542ce8eed_2_1035x429.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/5/c/6/5c60fc6620dbeffebffcc5ba528d325542ce8eed_2_1380x572.jpeg 2x" data-dominant-color="F3F3FA"></a></div><br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/0/9/2/09241621c6c9e07614190b61b17522ff48a188a0.jpeg" data-download-href="/uploads/short-url/1iRBWVeol3NHO5zEIE0RoF698Jy.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/0/9/2/09241621c6c9e07614190b61b17522ff48a188a0_2_690x117.jpeg" alt="image" data-base62-sha1="1iRBWVeol3NHO5zEIE0RoF698Jy" width="690" height="117" srcset="https://cdn3.ldstatic.com/optimized/4X/0/9/2/09241621c6c9e07614190b61b17522ff48a188a0_2_690x117.jpeg, https://cdn3.ldstatic.com/optimized/4X/0/9/2/09241621c6c9e07614190b61b17522ff48a188a0_2_1035x175.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/0/9/2/09241621c6c9e07614190b61b17522ff48a188a0_2_1380x234.jpeg 2x" data-dominant-color="F1F2F3"></a></div><p></p>
-            <p><small>27 个帖子 - 19 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333218">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3333218</link>
-          <pubDate>Thu, 10 Dec 2026 01:07:05 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333218</guid>
-          <source url="https://linux.do/t/topic/3333218.rss">今日阿里云安全助手聊天-随机掉落隐藏彩蛋-定制眼罩</source>
-        </item>
-        <item>
-          <title>115网盘领空间</title>
-          <dc:creator><![CDATA[Kiana]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <aside class="onebox allowlistedgeneric" data-onebox-src="https://115.com/storage/endorse">
-  <header class="source">
-      <img src="https://115.com/favicon.ico" class="site-icon" alt="" width="64" height="64">
-
-      <a href="https://115.com/storage/endorse" target="_blank" rel="noopener nofollow ugc">115.com</a>
-  </header>
-
-  <article class="onebox-body">
-    
-
-<h3><a href="https://115.com/storage/endorse" target="_blank" rel="noopener nofollow ugc">115生活 - 云存储、社交、生活的综合平台</a></h3>
-
-  <p>115生活是一个集云存储、社交、生活服务于一体的综合平台</p>
-
-
-  </article>
-
-  <div class="onebox-metadata">
-    
-    
-  </div>
-
-  <div style="clear: both"></div>
-</aside>
-<p>
-注册一年送5T<br>
-</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/8/7/9/879b6efc7b6cae1cf03e6486836a3bad52cdbb70.jpeg" data-download-href="/uploads/short-url/jlDtluPNIVBIWZjgcBEtsN6NJ6g.jpeg?dl=1" title="1000160497.jpg" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/8/7/9/879b6efc7b6cae1cf03e6486836a3bad52cdbb70_2_257x500.jpeg" alt="1000160497.jpg" data-base62-sha1="jlDtluPNIVBIWZjgcBEtsN6NJ6g" width="257" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/8/7/9/879b6efc7b6cae1cf03e6486836a3bad52cdbb70_2_257x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/8/7/9/879b6efc7b6cae1cf03e6486836a3bad52cdbb70_2_385x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/8/7/9/879b6efc7b6cae1cf03e6486836a3bad52cdbb70_2_514x1000.jpeg 2x" data-dominant-color="E8ECF7"></a></div><p></p>
-            <p><small>46 个帖子 - 43 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333206">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3333206</link>
-          <pubDate>Thu, 10 Dec 2026 01:04:41 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333206</guid>
-          <source url="https://linux.do/t/topic/3333206.rss">115网盘领空间</source>
-        </item>
-        <item>
-          <title>chatflow 签到半天号没了</title>
-          <dc:creator><![CDATA[半生向阳]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <p>老哥们，公益站都这样吗？ 还没开始用，天天签到，然后今天想用了 登录提示邀请码了， <img src="https://cdn.ldstatic.com/images/emoji/twemoji/sweat_smile.png?v=16" title=":sweat_smile:" class="emoji" alt=":sweat_smile:" loading="lazy" width="20" height="20"></p>
+            <p>平时交话费积累的积分可以兑换话费，部分积分年底到期，不用就浪费了。</p>
+<p><img src="https://cdn.ldstatic.com/images/emoji/twemoji/small_blue_diamond.png?v=16" title=":small_blue_diamond:" class="emoji" alt=":small_blue_diamond:" loading="lazy" width="20" height="20"> 移动：发送 “HF” 到 “10658999”<br>
+<img src="https://cdn.ldstatic.com/images/emoji/twemoji/small_blue_diamond.png?v=16" title=":small_blue_diamond:" class="emoji" alt=":small_blue_diamond:" loading="lazy" width="20" height="20"> 联通：发送 “JFJF#Q” 到 “10010”<br>
+<img src="https://cdn.ldstatic.com/images/emoji/twemoji/small_blue_diamond.png?v=16" title=":small_blue_diamond:" class="emoji" alt=":small_blue_diamond:" loading="lazy" width="20" height="20"> 电信：发送 “10601” 到 “10001”</p>
+<p>收到官方短信后，按照提示确认兑换。</p>
+<p><img src="https://cdn.ldstatic.com/images/emoji/twemoji/white_check_mark.png?v=16" title=":white_check_mark:" class="emoji" alt=":white_check_mark:" loading="lazy" width="20" height="20"> 纯积分兑换，无需额外付费<br>
+<img src="https://cdn.ldstatic.com/images/emoji/twemoji/white_check_mark.png?v=16" title=":white_check_mark:" class="emoji" alt=":white_check_mark:" loading="lazy" width="20" height="20"> 不改变套餐，不涉及自动续费<br>
+<img src="https://cdn.ldstatic.com/images/emoji/twemoji/white_check_mark.png?v=16" title=":white_check_mark:" class="emoji" alt=":white_check_mark:" loading="lazy" width="20" height="20"> 兑换的话费可抵扣后续通信费用</p>
+<p><img src="https://cdn.ldstatic.com/images/emoji/twemoji/warning.png?v=16" title=":warning:" class="emoji" alt=":warning:" loading="lazy" width="20" height="20"> 各地区兑换规则及积分有效期可能不同，确认前请核对短信内容。</p>
             <p><small>11 个帖子 - 10 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333191">阅读完整话题</a></p>
+            <p><a href="https://linux.do/t/topic/3346330">阅读完整话题</a></p>
           ]]></description>
-          <link>https://linux.do/t/topic/3333191</link>
-          <pubDate>Thu, 10 Dec 2026 01:00:57 +0000</pubDate>
+          <link>https://linux.do/t/topic/3346330</link>
+          <pubDate>Sat, 12 Dec 2026 00:39:20 +0000</pubDate>
           <discourse:topicPinned>No</discourse:topicPinned>
           <discourse:topicClosed>No</discourse:topicClosed>
           <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333191</guid>
-          <source url="https://linux.do/t/topic/3333191.rss">chatflow 签到半天号没了</source>
+          <guid isPermaLink="false">linux.do-topic-3346330</guid>
+          <source url="https://linux.do/t/topic/3346330.rss">🎁 免费兑换话费｜三大运营商积分福利（短信貌似只有联通行 其他的可以在公众号寻找）</source>
         </item>
         <item>
-          <title>115网盘老号领空间，领了85t</title>
-          <dc:creator><![CDATA[l516q1]]></dc:creator>
+          <title>深夜福利 glm5.4 glm5.3ev glm5.3f</title>
+          <dc:creator><![CDATA[lildub]]></dc:creator>
           <category>福利羊毛</category>
           <description><![CDATA[
-            <p>但云下载不能用，感觉没啥大的意义，用不到</p>
+            <p>接口地址（Base URL）: <a href="https://lildub123.filegear-sg.me/v1" class="inline-onebox" rel="noopener nofollow ugc">Sub2API - AI API Gateway</a><br>
+API Key:  c2stZDdjYmQ4YTE3NzVmZWJmYmQ3NWFlODViOWIwYjIxYjhjNTMwMmYxMzcxMGQ4NzE3YmU3NzIyZDJhMDVjMTIwOQ==<br>
+模型:                 GLM-5.4<br>
+GLM-5.3-EV<br>
+GLM-5.3-Flash<br>
+key是base64</p>
+            <p><small>8 个帖子 - 8 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3346153">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3346153</link>
+          <pubDate>Fri, 11 Dec 2026 22:26:11 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3346153</guid>
+          <source url="https://linux.do/t/topic/3346153.rss">深夜福利 glm5.4 glm5.3ev glm5.3f</source>
+        </item>
+        <item>
+          <title>抽2个Netcup EOS 平台免费vps注册邀请码</title>
+          <dc:creator><![CDATA[wwq hong]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p>抽奖主题：Netcup EOS 平台免费vps注册邀请码<br>
+<strong><img src="https://cdn.ldstatic.com/images/emoji/twemoji/memo.png?v=16" title=":memo:" class="emoji" alt=":memo:" loading="lazy" width="20" height="20"> 参与方式：</strong></p>
+<p>在本贴下随意回复</p>
+<p><strong><img src="https://cdn.ldstatic.com/images/emoji/twemoji/magnifying_glass_tilted_left.png?v=16" title=":magnifying_glass_tilted_left:" class="emoji" alt=":magnifying_glass_tilted_left:" loading="lazy" width="20" height="20"> 抽奖规则：</strong></p>
+<p>每位用户仅允许参与一次。<br>
+将使用 <a href="https://lottery.linux.do">LINUX DO 抽奖工具</a>在所有回复中随机抽取中奖者。</p>
+<p><strong><img src="https://cdn.ldstatic.com/images/emoji/twemoji/trophy.png?v=16" title=":trophy:" class="emoji" alt=":trophy:" loading="lazy" width="20" height="20"> 奖品详情：</strong><br>
+奖品1：Netcup EOS 平台注册邀请码×1<br>
+奖品2：Netcup EOS 平台注册邀请码×1<br>
+<strong><img src="https://cdn.ldstatic.com/images/emoji/twemoji/three_o_clock.png?v=16" title=":three_o_clock:" class="emoji" alt=":three_o_clock:" loading="lazy" width="20" height="20"> 活动时间：</strong></p>
+<p>截止时间：截止时间：12.12号晚上20点</p>
+<div class="md-table">
+<table>
+<thead>
+<tr>
+<th>推荐配置</th>
+<th>核</th>
+<th>内存</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 台 M16-64</td>
+<td>16</td>
+<td>64G</td>
+</tr>
+<tr>
+<td>3 台 M4-16 + 2 台 S4-8</td>
+<td>20</td>
+<td>64G</td>
+</tr>
+<tr>
+<td>4 台 M4-16</td>
+<td>16</td>
+<td>64G</td>
+</tr>
+<tr>
+<td>5 台 S4-8</td>
+<td>20</td>
+<td>40G</td>
+</tr>
+</tbody>
+</table>
+</div><p>上限：20 核 / 64G，单台最高 16 核。</p>
+<p><strong><img src="https://cdn.ldstatic.com/images/emoji/twemoji/warning.png?v=16" title=":warning:" class="emoji" alt=":warning:" loading="lazy" width="20" height="20"> 注意事项：</strong></p>
+<p>本活动将在活动截止时间后关闭回帖，以确保公正性。<br>
+中奖者将在活动结束后在本帖公布，并通过论坛站内信由发起人通知领奖方式。<br>
+所有规则及抽奖结果由 <a class="mention" href="https://linux.do/u/wwq_hong">@wwq_hong</a> 及论坛<a href="https://linux.do/about">管理团队</a>最终解释。</p>
+<p><strong><img src="https://cdn.ldstatic.com/images/emoji/twemoji/shield.png?v=16" title=":shield:" class="emoji" alt=":shield:" loading="lazy" width="20" height="20"> 发起人承诺：</strong></p>
+<p>作为本次抽奖的发起人 <a class="mention" href="https://linux.do/u/wwq_hong">@wwq_hong</a>，我承诺本话题的抽奖活动严格遵守 <a href="https://linux.do/t/topic/211016">LINUX DO 社区抽奖规则</a>。因违反上述规定引发的公平性争议或其他问题，均由我独立承担相应的道德与法律责任。</p>
+<hr>
+<p><strong>期待您的积极参与，祝您好运！如有任何疑问，欢迎随时联系 <a class="mention" href="https://linux.do/u/wwq_hong">@wwq_hong</a> 或论坛<a href="https://linux.do/about">管理团队</a>。</strong></p>
+            <p><small>86 个帖子 - 86 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3346131">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3346131</link>
+          <pubDate>Fri, 11 Dec 2026 22:05:35 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3346131</guid>
+          <source url="https://linux.do/t/topic/3346131.rss">抽2个Netcup EOS 平台免费vps注册邀请码</source>
+        </item>
+        <item>
+          <title>Muse 30次助力</title>
+          <dc:creator><![CDATA[Kirer]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p>[奖品]：Muse 30次助力<br>
+<img src="https://cdn.ldstatic.com/images/emoji/twemoji/three_o_clock.png?v=16" title=":three_o_clock:" class="emoji" alt=":three_o_clock:" loading="lazy" width="20" height="20"> 活动时间： 开始时间：<span class="discourse-local-date" data-date="2026-12-12" data-email-preview="Sat, Dec 12, 2026 5:41 AM CST" data-time="05:41:25" data-timezone="Asia/Shanghai">Sat, Dec 12, 2026 5:41 AM CST</span> 截止时间：<span class="discourse-local-date" data-date="2026-12-12" data-email-preview="Sat, Dec 12, 2026 10:00 PM CST" data-time="22:00:00" data-timezone="Asia/Shanghai">Sat, Dec 12, 2026 10:00 PM CST</span><br>
+<img src="https://cdn.ldstatic.com/images/emoji/twemoji/memo.png?v=16" title=":memo:" class="emoji" alt=":memo:" loading="lazy" width="20" height="20"> 参与方式： 在本贴下回复“你的邀请码”即可参与。</p>
+            <p><small>228 个帖子 - 224 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3346114">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3346114</link>
+          <pubDate>Fri, 11 Dec 2026 21:42:29 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3346114</guid>
+          <source url="https://linux.do/t/topic/3346114.rss">Muse 30次助力</source>
+        </item>
+        <item>
+          <title>一张香港711 20港币优惠券</title>
+          <dc:creator><![CDATA[孙悟元🏳️‍⚧️]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p>先来看看文章吧</p>
+<aside class="quote quote-modified" data-post="1" data-topic="3346015">
+  <div class="title">
+    <div class="quote-controls"></div>
+    <img alt="" width="24" height="24" src="https://cdn.ldstatic.com/user_avatar/linux.do/wuyuan/48/534977_2.png" class="avatar">
+    <div class="quote-title__text-content">
+      <a href="https://linux.do/t/topic/3346015">无聊是杀死我们生活与快乐的元凶（去香港玩后记）</a> <a class="badge-category__wrapper " href="https://linux.do/c/gossip/11"><span data-category-id="11" style="--category-badge-color: #3AB54A; --category-badge-text-color: #000000;" data-drop-close="true" class="badge-category --style-icon "><svg class="fa d-icon svg-icon svg-node" aria-hidden="true"><svg id="droplet" viewBox="0 0 384 512" overflow="visible">
+  <path d="M192 512C86 512 0 426 0 320 0 228.8 130.2 45.9 166.6-3.5 172.5-11.5 181.8-16 191.8-16l.4 0c10 0 19.3 4.5 25.2 12.5 36.4 49.4 166.6 232.3 166.6 323.5 0 106-86 192-192 192zM112 312c0-13.3-10.7-24-24-24s-24 10.7-24 24c0 75.1 60.9 136 136 136 13.3 0 24-10.7 24-24s-10.7-24-24-24c-48.6 0-88-39.4-88-88z"></path>
+</svg></svg>
+<span class="badge-category__name">搞七捻三</span></span></a>
+    </div>
+  </div>
+  <blockquote>
+    文章仅使用传统AI进行语音输入。 
+我曾无数次抱怨时间过得太快，恍惚之间，已经过去了很久很久。我至今还记得我从小学毕业那天回头看向我同学的时候，自那之后仿佛记忆断层，我的初中、我的高一高二上学期，一切的一切，我几乎都淡忘了。我长时间总结为一种归纳，也就是说我们的大脑将我们所经历过的日复一日的寻常归纳为了同一种事物，将其压缩了，压缩得很小。我不再记得我每一天的上课，不再记得我所学过的东西。在我的生命…
+  </blockquote>
+</aside>
+
+<p>抽奖主题：一张香港711 20港币优惠券</p>
+<p><strong><img src="https://cdn.ldstatic.com/images/emoji/twemoji/trophy.png?v=16" title=":trophy:" class="emoji" alt=":trophy:" loading="lazy" width="20" height="20"> 奖品详情：</strong></p>
+<p>一张香港711 20港币优惠券</p>
+<p><strong><img src="https://cdn.ldstatic.com/images/emoji/twemoji/three_o_clock.png?v=16" title=":three_o_clock:" class="emoji" alt=":three_o_clock:" loading="lazy" width="20" height="20"> 活动时间：</strong></p>
+<p>开始时间：<span class="discourse-local-date" data-date="2026-12-12" data-email-preview="Sat, Dec 12, 2026 3:40 AM CST" data-time="03:40:43" data-timezone="Asia/Shanghai">Sat, Dec 12, 2026 3:40 AM CST</span><br>
+截止时间：<span class="discourse-local-date" data-date="2026-12-13" data-email-preview="Sun, Dec 13, 2026 10:00 PM CST" data-time="22:00:00" data-timezone="Asia/Shanghai">Sun, Dec 13, 2026 10:00 PM CST</span></p>
+<p><strong><img src="https://cdn.ldstatic.com/images/emoji/twemoji/memo.png?v=16" title=":memo:" class="emoji" alt=":memo:" loading="lazy" width="20" height="20"> 参与方式：</strong></p>
+<p>在本贴下回复任意内容即可参与。</p>
+<p><strong><img src="https://cdn.ldstatic.com/images/emoji/twemoji/magnifying_glass_tilted_left.png?v=16" title=":magnifying_glass_tilted_left:" class="emoji" alt=":magnifying_glass_tilted_left:" loading="lazy" width="20" height="20"> 抽奖规则：</strong></p>
+<p>每位用户仅允许参与一次。<br>
+将使用 <a href="https://lottery.linux.do">LINUX DO 抽奖工具</a>在所有回复中随机抽取中奖者。</p>
+<p><strong><img src="https://cdn.ldstatic.com/images/emoji/twemoji/warning.png?v=16" title=":warning:" class="emoji" alt=":warning:" loading="lazy" width="20" height="20"> 注意事项：</strong></p>
+<p>本活动将在活动截止时间后关闭回帖，以确保公正性。<br>
+中奖者将在活动结束后在本帖公布，并通过论坛站内信由发起人通知领奖方式。<br>
+所有规则及抽奖结果由 <a class="mention" href="https://linux.do/u/wuyuan">@wuyuan</a> 及论坛<a href="https://linux.do/about">管理团队</a>最终解释。</p>
+<p><strong><img src="https://cdn.ldstatic.com/images/emoji/twemoji/shield.png?v=16" title=":shield:" class="emoji" alt=":shield:" loading="lazy" width="20" height="20"> 发起人承诺：</strong></p>
+<p>作为本次抽奖的发起人 <a class="mention" href="https://linux.do/u/wuyuan">@wuyuan</a>，我承诺本话题的抽奖活动严格遵守 <a href="https://linux.do/t/topic/211016">LINUX DO 社区抽奖规则</a>。因违反上述规定引发的公平性争议或其他问题，均由我独立承担相应的道德与法律责任。</p>
+<hr>
+<p><strong>期待您的积极参与，祝您好运！如有任何疑问，欢迎随时联系 <a class="mention" href="https://linux.do/u/wuyuan">@wuyuan</a> 或论坛<a href="https://linux.do/about">管理团队</a>。</strong></p>
             <p><small>3 个帖子 - 3 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333172">阅读完整话题</a></p>
+            <p><a href="https://linux.do/t/topic/3346025">阅读完整话题</a></p>
           ]]></description>
-          <link>https://linux.do/t/topic/3333172</link>
-          <pubDate>Thu, 10 Dec 2026 00:57:00 +0000</pubDate>
+          <link>https://linux.do/t/topic/3346025</link>
+          <pubDate>Fri, 11 Dec 2026 19:42:27 +0000</pubDate>
           <discourse:topicPinned>No</discourse:topicPinned>
           <discourse:topicClosed>No</discourse:topicClosed>
           <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333172</guid>
-          <source url="https://linux.do/t/topic/3333172.rss">115网盘老号领空间，领了85t</source>
+          <guid isPermaLink="false">linux.do-topic-3346025</guid>
+          <source url="https://linux.do/t/topic/3346025.rss">一张香港711 20港币优惠券</source>
         </item>
         <item>
-          <title>115网盘领空间！</title>
-          <dc:creator><![CDATA[Peiying Wang]]></dc:creator>
+          <title>Epic Games免费领取Discord Nitro（1个月）</title>
+          <dc:creator><![CDATA[-SUKERO-]]></dc:creator>
           <category>福利羊毛</category>
           <description><![CDATA[
-            <p>我在115生活已经 16 年了。<br>
-我领到了 80TB 长期空间。<br>
-领长期空间 · 好运天天见抽长期VIP(高级版) · 老乡星期五抽现金，头奖 18000 元(税前)<br>
-欢迎扫码看看，符合条件的老乡可以免费领空间。<br>
-活动到元宵节 2027年02月20日 结束。</p><aside class="onebox allowlistedgeneric" data-onebox-src="https://115.com/storage/endorse">
-  <header class="source">
-      <img src="https://115.com/favicon.ico" class="site-icon" alt="" width="64" height="64">
-
-      <a href="https://115.com/storage/endorse" target="_blank" rel="noopener nofollow ugc">115.com</a>
-  </header>
-
-  <article class="onebox-body">
-    
-
-<h3><a href="https://115.com/storage/endorse" target="_blank" rel="noopener nofollow ugc">115生活 - 云存储、社交、生活的综合平台</a></h3>
-
-  <p>115生活是一个集云存储、社交、生活服务于一体的综合平台</p>
-
-
-  </article>
-
-  <div class="onebox-metadata">
-    
-    
-  </div>
-
-  <div style="clear: both"></div>
-</aside>
-<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/5/e/d/5ed30877e241966e7a3429c86aedff9c24e06534.jpeg" data-download-href="/uploads/short-url/dwR199ifZ6elcb2pOJwpUZn3Ci8.jpeg?dl=1" title="IMG_1472" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/5/e/d/5ed30877e241966e7a3429c86aedff9c24e06534_2_356x500.jpeg" alt="IMG_1472" data-base62-sha1="dwR199ifZ6elcb2pOJwpUZn3Ci8" width="356" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/5/e/d/5ed30877e241966e7a3429c86aedff9c24e06534_2_356x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/5/e/d/5ed30877e241966e7a3429c86aedff9c24e06534_2_534x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/5/e/d/5ed30877e241966e7a3429c86aedff9c24e06534_2_712x1000.jpeg 2x" data-dominant-color="DCE1EF"></a></div><p></p>
-            <p><small>99 个帖子 - 81 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333065">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3333065</link>
-          <pubDate>Thu, 10 Dec 2026 00:35:52 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333065</guid>
-          <source url="https://linux.do/t/topic/3333065.rss">115网盘领空间！</source>
-        </item>
-        <item>
-          <title>女娲 Nuwax 免费送一台 8G 的 AI云电脑，无需绑卡</title>
-          <dc:creator><![CDATA[hoos]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <p>女娲 Nuwax 免费送一台 8G 的 AI云电脑，无需绑卡</p>
-<p><a href="https://nuwax.com/" rel="noopener nofollow ugc">直达链接:</a></p>
-<p>ui很草台班子，回答个ip用了15秒。</p>
-<p>模型是deepseek—1017不知道能不能反代出来用，想搞的掂量一下。</p>
-<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/2/6/0/26063baf1cb737c2312d9b8c48d197ef4507b3e4.jpeg" data-download-href="/uploads/short-url/5qnuTxuOp8SBBHkEYAONLGTDhmk.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/2/6/0/26063baf1cb737c2312d9b8c48d197ef4507b3e4_2_690x470.jpeg" alt="image" data-base62-sha1="5qnuTxuOp8SBBHkEYAONLGTDhmk" width="690" height="470" srcset="https://cdn3.ldstatic.com/optimized/4X/2/6/0/26063baf1cb737c2312d9b8c48d197ef4507b3e4_2_690x470.jpeg, https://cdn3.ldstatic.com/optimized/4X/2/6/0/26063baf1cb737c2312d9b8c48d197ef4507b3e4_2_1035x705.jpeg 1.5x, https://cdn3.ldstatic.com/original/4X/2/6/0/26063baf1cb737c2312d9b8c48d197ef4507b3e4.jpeg 2x" data-dominant-color="F0F1EF"></a></div><p></p>
-            <p><small>14 个帖子 - 14 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3333026">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3333026</link>
-          <pubDate>Thu, 10 Dec 2026 00:24:36 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3333026</guid>
-          <source url="https://linux.do/t/topic/3333026.rss">女娲 Nuwax 免费送一台 8G 的 AI云电脑，无需绑卡</source>
-        </item>
-        <item>
-          <title>永不失联，使用手机自带的设置上网</title>
-          <dc:creator><![CDATA[hoos]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <p>最近新学的一个不需要任何软件就可以上网的方式，分享给各位佬<br>
-只建议这是作为临时使用，作为备用，不建议拿来长期使用<br>
-不需要下载软件，使用手机设置自带的v屁n就可以链接外网<br>
-下方是图文教程，我这是苹果手机的设置方法<br>
-<a href="https://www.vpngate.net/cn/" rel="noopener nofollow ugc">IP选择直达链接</a><br>
-</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/0/a/6/0a681e9e1d3256b91d2924cf51ab36414a00b67a.jpeg" data-download-href="/uploads/short-url/1u3QH5u37ZQznC3NXAm64YQ8e38.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/0/a/6/0a681e9e1d3256b91d2924cf51ab36414a00b67a_2_360x500.jpeg" alt="image" data-base62-sha1="1u3QH5u37ZQznC3NXAm64YQ8e38" width="360" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/0/a/6/0a681e9e1d3256b91d2924cf51ab36414a00b67a_2_360x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/0/a/6/0a681e9e1d3256b91d2924cf51ab36414a00b67a_2_540x750.jpeg 1.5x, https://cdn3.ldstatic.com/original/4X/0/a/6/0a681e9e1d3256b91d2924cf51ab36414a00b67a.jpeg 2x" data-dominant-color="EAEAEB"></a></div><br>
-这里面的IP最好是选择会话少的，时间最近的<br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/8/2/e/82e1b42eab09378afd3df78a579272569b823c43.jpeg" data-download-href="/uploads/short-url/iFPDDQIWRNrqe1h757DoUOVHQLp.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/8/2/e/82e1b42eab09378afd3df78a579272569b823c43_2_690x422.jpeg" alt="image" data-base62-sha1="iFPDDQIWRNrqe1h757DoUOVHQLp" width="690" height="422" srcset="https://cdn3.ldstatic.com/optimized/4X/8/2/e/82e1b42eab09378afd3df78a579272569b823c43_2_690x422.jpeg, https://cdn3.ldstatic.com/optimized/4X/8/2/e/82e1b42eab09378afd3df78a579272569b823c43_2_1035x633.jpeg 1.5x, https://cdn3.ldstatic.com/original/4X/8/2/e/82e1b42eab09378afd3df78a579272569b823c43.jpeg 2x" data-dominant-color="E6EBEC"></a></div><p></p>
-            <p><small>11 个帖子 - 6 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3332975">阅读完整话题</a></p>
-          ]]></description>
-          <link>https://linux.do/t/topic/3332975</link>
-          <pubDate>Thu, 10 Dec 2026 00:02:46 +0000</pubDate>
-          <discourse:topicPinned>No</discourse:topicPinned>
-          <discourse:topicClosed>No</discourse:topicClosed>
-          <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3332975</guid>
-          <source url="https://linux.do/t/topic/3332975.rss">永不失联，使用手机自带的设置上网</source>
-        </item>
-        <item>
-          <title>[gemini ultra支持第三方客户端] 配置&amp;步骤分享</title>
-          <dc:creator><![CDATA[mango]]></dc:creator>
-          <category>福利羊毛</category>
-          <description><![CDATA[
-            <h3><a name="p-25883606-h-1" class="anchor" href="https://linux.do#p-25883606-h-1" aria-label="标题链接"></a>概要</h3>
-<p>哈基米 12 月 9 号也就是北京时间的今天支持 pi 以及部分三方客户端直接调用，而且是反重力之外的额度。<br>
-</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/2/a/a/2aace0bfef0805ca36b994f663005c2eaed8b52e.png" data-download-href="/uploads/short-url/65wrsWmseSHEIHz9kWUMtWUOXKK.png?dl=1" title="1796852971211" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/2/a/a/2aace0bfef0805ca36b994f663005c2eaed8b52e_2_690x376.png" alt="1796852971211" data-base62-sha1="65wrsWmseSHEIHz9kWUMtWUOXKK" width="690" height="376" srcset="https://cdn3.ldstatic.com/optimized/4X/2/a/a/2aace0bfef0805ca36b994f663005c2eaed8b52e_2_690x376.png, https://cdn3.ldstatic.com/optimized/4X/2/a/a/2aace0bfef0805ca36b994f663005c2eaed8b52e_2_1035x564.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/2/a/a/2aace0bfef0805ca36b994f663005c2eaed8b52e_2_1380x752.png 2x" data-dominant-color="141616"></a></div><br>
-模型支持 gemini-4 carbon/neon/hydrogen 以及 gemini-3.5-flash-lite<p></p>
-<h3><a name="p-25883606-pi-2" class="anchor" href="https://linux.do#p-25883606-pi-2" aria-label="标题链接"></a>配置pi客户端</h3>
-<ol>
-<li>升级 pi 到最新客户端</li>
-<li>在终端执行 <code>pi auth login google-ai-ultra</code> 进行授权<br>
-<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/7/f/f/7ff933a67d34ddf0fdba1b89d2c07e81c5891dbb.png" data-download-href="/uploads/short-url/ig6yafwiU2Vx3XbnOR0x9Jz3AwP.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/7/f/f/7ff933a67d34ddf0fdba1b89d2c07e81c5891dbb_2_690x434.png" alt="image" data-base62-sha1="ig6yafwiU2Vx3XbnOR0x9Jz3AwP" width="690" height="434" srcset="https://cdn3.ldstatic.com/optimized/4X/7/f/f/7ff933a67d34ddf0fdba1b89d2c07e81c5891dbb_2_690x434.png, https://cdn3.ldstatic.com/original/4X/7/f/f/7ff933a67d34ddf0fdba1b89d2c07e81c5891dbb.png 1.5x, https://cdn3.ldstatic.com/original/4X/7/f/f/7ff933a67d34ddf0fdba1b89d2c07e81c5891dbb.png 2x" data-dominant-color="151616"></a></div></li>
-<li>pi 切换到 google-ai-utrl 相关模型即可，我用的 magpie 插件支持使用。<br>
-<img src="https://cdn3.ldstatic.com/original/4X/4/c/e/4cecf4cbcc0a3506664f65b149289b1c033d2988.png" alt="1796853453205" data-base62-sha1="aYvXMaT7Np6gBmUOpZRDAR1TGnm" width="437" height="94"></li>
+            <ol>
+<li>获取Discord<br>
+<a href="https://store.epicgames.com/p/discord" rel="noopener nofollow ugc">https://store.epicgames.com/p/discord</a></li>
+<li>获取Discord Nitro<br>
+<a href="https://store.epicgames.com/p/discord--discord-nitro" rel="noopener nofollow ugc">https://store.epicgames.com/p/discord--discord-nitro</a></li>
+<li>登录Epic Games绑定的邮箱，查收兑换邮件并按指引完成兑换</li>
 </ol>
-<h3><a name="p-25883606-h-3" class="anchor" href="https://linux.do#p-25883606-h-3" aria-label="标题链接"></a>额度</h3>
-<p>没有写明，但是google-ai-utrl 不占用 Antigravity额度，而且组内所有模型都占用统一额度池，应该走的独立的 api 额度。<br>
-</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/f/3/2/f32cec6b6fefbab49c5e863dd6712768166c4883.png" data-download-href="/uploads/short-url/yHegXlQ4zE3YVlc8ErxW8M0MdQT.png?dl=1" title="1796853557296" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/f/3/2/f32cec6b6fefbab49c5e863dd6712768166c4883_2_690x144.png" alt="1796853557296" data-base62-sha1="yHegXlQ4zE3YVlc8ErxW8M0MdQT" width="690" height="144" srcset="https://cdn3.ldstatic.com/optimized/4X/f/3/2/f32cec6b6fefbab49c5e863dd6712768166c4883_2_690x144.png, https://cdn3.ldstatic.com/optimized/4X/f/3/2/f32cec6b6fefbab49c5e863dd6712768166c4883_2_1035x216.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/f/3/2/f32cec6b6fefbab49c5e863dd6712768166c4883_2_1380x288.png 2x" data-dominant-color="1B1D1E"></a></div><p></p>
-<h3><a name="p-25883606-enjoy-4" class="anchor" href="https://linux.do#p-25883606-enjoy-4" aria-label="标题链接"></a>enjoy 哈基米</h3>
-<p>顺便哈基米也要出企业版 muse 了，感觉个人版 muse 不远了，google 还是那个巨无霸啊。</p>
-            <p><small>10 个帖子 - 10 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3332884">阅读完整话题</a></p>
+<p><strong>注：此优惠对过去12个月内没有订阅Nitro的Discord用户有效</strong></p>
+            <p><small>5 个帖子 - 5 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3345887">阅读完整话题</a></p>
           ]]></description>
-          <link>https://linux.do/t/topic/3332884</link>
-          <pubDate>Wed, 09 Dec 2026 22:03:03 +0000</pubDate>
+          <link>https://linux.do/t/topic/3345887</link>
+          <pubDate>Fri, 11 Dec 2026 17:45:37 +0000</pubDate>
           <discourse:topicPinned>No</discourse:topicPinned>
           <discourse:topicClosed>No</discourse:topicClosed>
           <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3332884</guid>
-          <source url="https://linux.do/t/topic/3332884.rss">[gemini ultra支持第三方客户端] 配置&amp;步骤分享</source>
+          <guid isPermaLink="false">linux.do-topic-3345887</guid>
+          <source url="https://linux.do/t/topic/3345887.rss">Epic Games免费领取Discord Nitro（1个月）</source>
         </item>
         <item>
-          <title>team 0刀5席位，母号现在2-6元一个了，别买贵了</title>
-          <dc:creator><![CDATA[jinling]]></dc:creator>
+          <title>tokenplus到明早8点有免费step5可以用</title>
+          <dc:creator><![CDATA[尼哥]]></dc:creator>
           <category>福利羊毛</category>
           <description><![CDATA[
-            <p>team 0刀5席位，母号现在2-6元一个了，一卡多绑的</p><aside class="onebox allowlistedgeneric" data-onebox-src="https://ldcstore.com/product/0bcd43ec-6747-4b6e-99ba-650a81282682">
+            <p>tokenplus，直接创建key用就可以。可惜看见晚了点。今早8点就开始得，速度还行。<br>
+</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/4/4/d/44dfb07963aa5f3781c29d820bc88e1bd38da375.png" data-download-href="/uploads/short-url/9PhIEvZ4bpnWkbIvfdwGYE7RXA9.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/4/4/d/44dfb07963aa5f3781c29d820bc88e1bd38da375_2_690x345.png" alt="image" data-base62-sha1="9PhIEvZ4bpnWkbIvfdwGYE7RXA9" width="690" height="345" srcset="https://cdn3.ldstatic.com/optimized/4X/4/4/d/44dfb07963aa5f3781c29d820bc88e1bd38da375_2_690x345.png, https://cdn3.ldstatic.com/optimized/4X/4/4/d/44dfb07963aa5f3781c29d820bc88e1bd38da375_2_1035x517.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/4/4/d/44dfb07963aa5f3781c29d820bc88e1bd38da375_2_1380x690.png 2x" data-dominant-color="FDFDFD"></a></div><p></p>
+            <p><small>1 个帖子 - 1 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3345738">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3345738</link>
+          <pubDate>Fri, 11 Dec 2026 16:31:43 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3345738</guid>
+          <source url="https://linux.do/t/topic/3345738.rss">tokenplus到明早8点有免费step5可以用</source>
+        </item>
+        <item>
+          <title>谷歌港区一折优惠</title>
+          <dc:creator><![CDATA[Chaxi]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/9/e/d/9ed9e1fefd6f291d3865765cb657bc80dd87e262.jpeg" data-download-href="/uploads/short-url/mFgfCXwPgSApwtmHkCvALEcAdfI.jpeg?dl=1" title="IMG_0653" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/9/e/d/9ed9e1fefd6f291d3865765cb657bc80dd87e262_2_229x500.jpeg" alt="IMG_0653" data-base62-sha1="mFgfCXwPgSApwtmHkCvALEcAdfI" width="229" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/9/e/d/9ed9e1fefd6f291d3865765cb657bc80dd87e262_2_229x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/9/e/d/9ed9e1fefd6f291d3865765cb657bc80dd87e262_2_343x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/9/e/d/9ed9e1fefd6f291d3865765cb657bc80dd87e262_2_458x1000.jpeg 2x" data-dominant-color="E0E6EE"></a></div><br>
+苹果手机下谷歌one随机刷新港区优惠，别的佬也能刷出1.99的美区和土区，但是商店支付风控有点不好解决<p></p>
+            <p><small>34 个帖子 - 23 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3345506">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3345506</link>
+          <pubDate>Fri, 11 Dec 2026 15:19:51 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3345506</guid>
+          <source url="https://linux.do/t/topic/3345506.rss">谷歌港区一折优惠</source>
+        </item>
+        <item>
+          <title>Epic 游戏：《Julai》、《Zi》免费领</title>
+          <dc:creator><![CDATA[灶精儿]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p>12月11日新增，注意限免将于12月15日结束<br>
+由独立开发者 LKnarrative 制作的坦克射击游戏《Zi》目前正在 Epic 游戏商城开启限时免费领取活动。<br>
+需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的特别促销，<br>
+附游戏商品页（<strong><a href="https://store.epicgames.com/p/next-game-c139be" rel="noopener nofollow ugc">https://store.epicgames.com/p/next-game-c139be</a></strong>）。</p>
+<p>注意限免将于12月15日结束由独立开发者 LKnarrative 制作的科幻沙盒射击游戏《Julai》目前正在 Epic 商城开启限时免费领取“喜加一”活动。需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的特别促销<br>
+附游戏商品页: <strong><a href="https://store.epicgames.com/p/julai-03ca17" rel="noopener nofollow ugc">https://store.epicgames.com/p/julai-03ca17</a></strong><br>
+游戏中，玩家可以驾驶飞船探索科幻世界，前往星球外围的太空区域参与战斗，也可以深入矿坑展开探险。探索过程中，玩家将遭遇各种敌方飞船、防御炮塔以及强大的头目，还需要提防附着在飞船外壳上并持续造成破坏的黏性生物。玩家可以在战斗和探索过程中收集绿色扳手，用于解锁引擎、武器及装甲部件，还能通过收集红心强化飞船装甲。如果武器受损或飞船被击落，玩家可以进入造船厂界面更换装备，随后重返战场，并根据自己的战术风格打造专属星舰。</p>
+            <p><small>1 个帖子 - 1 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3345461">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3345461</link>
+          <pubDate>Fri, 11 Dec 2026 15:10:47 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3345461</guid>
+          <source url="https://linux.do/t/topic/3345461.rss">Epic 游戏：《Julai》、《Zi》免费领</source>
+        </item>
+        <item>
+          <title>百度网盘 每月领取500G</title>
+          <dc:creator><![CDATA[SPCX]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p>每月都能领<br>
+非新用户专属</p><aside class="onebox allowlistedgeneric" data-onebox-src="https://pan.baidu.com/comps/view/MV84NTZfMTAzMF8yODU2X29ubGluZQ">
   <header class="source">
-      <img src="https://cdn3.ldstatic.com/original/4X/b/e/7/be7589c63b093c84f5fb88b1f8c6253ba5f955fb.svg" class="site-icon" alt="" data-dominant-color="" width="64" height="64">
 
-      <a href="https://ldcstore.com/product/0bcd43ec-6747-4b6e-99ba-650a81282682" target="_blank" rel="noopener nofollow ugc">LD士多</a>
+      <a href="https://pan.baidu.com/comps/view/MV84NTZfMTAzMF8yODU2X29ubGluZQ" target="_blank" rel="noopener nofollow ugc">pan.baidu.com</a>
   </header>
 
   <article class="onebox-body">
-    <div class="aspect-image" style="--aspect-ratio:690/361;"><img src="https://cdn3.ldstatic.com/original/4X/3/1/c/31c23690df724757e5f19c92a76be7774d3918a2.png" class="thumbnail" alt="" data-dominant-color="D3C6B6" width="690" height="362"></div>
+    
 
-<h3><a href="https://ldcstore.com/product/0bcd43ec-6747-4b6e-99ba-650a81282682" target="_blank" rel="noopener nofollow ugc">商品详情 - LD士多</a></h3>
+<h3><a href="https://pan.baidu.com/comps/view/MV84NTZfMTAzMF8yODU2X29ubGluZQ" target="_blank" rel="noopener nofollow ugc">新vip免费领NA</a></h3>
 
-  <p>在 LD士多 查看商品详情、价格与兑换方式。</p>
 
 
   </article>
@@ -691,16 +460,214 @@ win：Hills、小幻影视</p>
   <div style="clear: both"></div>
 </aside>
 
-            <p><small>83 个帖子 - 80 位参与者</small></p>
-            <p><a href="https://linux.do/t/topic/3332849">阅读完整话题</a></p>
+            <p><small>7 个帖子 - 7 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3345423">阅读完整话题</a></p>
           ]]></description>
-          <link>https://linux.do/t/topic/3332849</link>
-          <pubDate>Wed, 09 Dec 2026 20:29:14 +0000</pubDate>
+          <link>https://linux.do/t/topic/3345423</link>
+          <pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
           <discourse:topicPinned>No</discourse:topicPinned>
           <discourse:topicClosed>No</discourse:topicClosed>
           <discourse:topicArchived>No</discourse:topicArchived>
-          <guid isPermaLink="false">linux.do-topic-3332849</guid>
-          <source url="https://linux.do/t/topic/3332849.rss">team 0刀5席位，母号现在2-6元一个了，别买贵了</source>
+          <guid isPermaLink="false">linux.do-topic-3345423</guid>
+          <source url="https://linux.do/t/topic/3345423.rss">百度网盘 每月领取500G</source>
+        </item>
+        <item>
+          <title>gemini 一折促销3个月，99一年的会员</title>
+          <dc:creator><![CDATA[Junqiweng]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p>Gemini ios 一折促销优惠，直接上图，直接干。还有一年99刀的会员。两个小号全部土区一折，大号土区没优惠，转到美区就是一折+99刀一年。<br>
+无需任何操作，直接登录看有没有资格。礼品卡直接付</p>
+<div class="d-image-grid">
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/f/5/a/f5a4aae844c76b49c17021545c29d262aa3fd201.jpeg" data-download-href="/uploads/short-url/z33MioMrKnOtQIGZC3RDvUYNsNX.jpeg?dl=1" title="IMG_7985" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/f/5/a/f5a4aae844c76b49c17021545c29d262aa3fd201_2_230x500.jpeg" alt="IMG_7985" data-base62-sha1="z33MioMrKnOtQIGZC3RDvUYNsNX" width="230" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/f/5/a/f5a4aae844c76b49c17021545c29d262aa3fd201_2_230x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/f/5/a/f5a4aae844c76b49c17021545c29d262aa3fd201_2_345x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/f/5/a/f5a4aae844c76b49c17021545c29d262aa3fd201_2_460x1000.jpeg 2x" data-dominant-color="EAECF0"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/2/0/5/205acd8a5042027ca93a281d11393bf9ae0227b1.png" data-download-href="/uploads/short-url/4CdP2Y0gh0pwKk0z4RthSE5AYiR.png?dl=1" title="IMG_0025" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/2/0/5/205acd8a5042027ca93a281d11393bf9ae0227b1_2_231x500.png" alt="IMG_0025" data-base62-sha1="4CdP2Y0gh0pwKk0z4RthSE5AYiR" width="231" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/2/0/5/205acd8a5042027ca93a281d11393bf9ae0227b1_2_231x500.png, https://cdn3.ldstatic.com/optimized/4X/2/0/5/205acd8a5042027ca93a281d11393bf9ae0227b1_2_346x750.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/2/0/5/205acd8a5042027ca93a281d11393bf9ae0227b1_2_462x1000.png 2x" data-dominant-color="E8ECF1"></a></div><p></p>
+</div>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/9/f/0/9f0c71743a8d269c34ab1adf2d0b545132ed8cb4.jpeg" data-download-href="/uploads/short-url/mH0zMINmO3YgsKpfYwQrfCL0nc0.jpeg?dl=1" title="IMG_7986" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/9/f/0/9f0c71743a8d269c34ab1adf2d0b545132ed8cb4_2_230x500.jpeg" alt="IMG_7986" data-base62-sha1="mH0zMINmO3YgsKpfYwQrfCL0nc0" width="230" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/9/f/0/9f0c71743a8d269c34ab1adf2d0b545132ed8cb4_2_230x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/9/f/0/9f0c71743a8d269c34ab1adf2d0b545132ed8cb4_2_345x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/9/f/0/9f0c71743a8d269c34ab1adf2d0b545132ed8cb4_2_460x1000.jpeg 2x" data-dominant-color="EAECF0"></a></div><p></p>
+            <p><small>85 个帖子 - 63 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3345369">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3345369</link>
+          <pubDate>Fri, 11 Dec 2026 14:44:56 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3345369</guid>
+          <source url="https://linux.do/t/topic/3345369.rss">gemini 一折促销3个月，99一年的会员</source>
+        </item>
+        <item>
+          <title>国内可以开的虚拟卡有哪些</title>
+          <dc:creator><![CDATA[fisherkk]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p>主要用于支付ai的订阅，国人还可以开哪些好用虚拟卡，求大佬推荐。</p>
+            <p><small>16 个帖子 - 6 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3345317">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3345317</link>
+          <pubDate>Fri, 11 Dec 2026 14:36:12 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3345317</guid>
+          <source url="https://linux.do/t/topic/3345317.rss">国内可以开的虚拟卡有哪些</source>
+        </item>
+        <item>
+          <title>美区Google Pro 也能4.99刀/月了！</title>
+          <dc:creator><![CDATA[JackMing]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p>美区Google  Pro 也能4.99刀/月了！<br>
+苹果手机 Gemini登录，之前注册的新号都能刷出来了</p>
+            <p><small>20 个帖子 - 18 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3345176">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3345176</link>
+          <pubDate>Fri, 11 Dec 2026 14:07:14 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3345176</guid>
+          <source url="https://linux.do/t/topic/3345176.rss">美区Google Pro 也能4.99刀/月了！</source>
+        </item>
+        <item>
+          <title>zcode的臭鸡蛋</title>
+          <dc:creator><![CDATA[小草]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/3/d/8/3d84481525e0617c647ef68b757f3f76154f1b27.png" data-download-href="/uploads/short-url/8McxkLnUeLnMVFAZRNk2GGzfrjF.png?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/3/d/8/3d84481525e0617c647ef68b757f3f76154f1b27_2_690x167.png" alt="image" data-base62-sha1="8McxkLnUeLnMVFAZRNk2GGzfrjF" width="690" height="167" srcset="https://cdn3.ldstatic.com/optimized/4X/3/d/8/3d84481525e0617c647ef68b757f3f76154f1b27_2_690x167.png, https://cdn3.ldstatic.com/optimized/4X/3/d/8/3d84481525e0617c647ef68b757f3f76154f1b27_2_1035x250.png 1.5x, https://cdn3.ldstatic.com/optimized/4X/3/d/8/3d84481525e0617c647ef68b757f3f76154f1b27_2_1380x334.png 2x" data-dominant-color="303030"></a></div><br>
+又发臭鸡蛋啦，各位佬赶紧去领吧，手慢无<p></p>
+            <p><small>16 个帖子 - 13 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3344966">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3344966</link>
+          <pubDate>Fri, 11 Dec 2026 13:45:57 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3344966</guid>
+          <source url="https://linux.do/t/topic/3344966.rss">zcode的臭鸡蛋</source>
+        </item>
+        <item>
+          <title>Zcode臭鸡蛋领不了的可以试试这两个办法</title>
+          <dc:creator><![CDATA[fydododo]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p>1.更新到最新版本<br>
+2.退出登录，删除 C:\Users\【用户名】.zcode\v2\telemetry-state.json 这个文件，再重新登录</p>
+<p>9点开闸了快点领，晚了就没有了</p>
+            <p><small>7 个帖子 - 6 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3344934">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3344934</link>
+          <pubDate>Fri, 11 Dec 2026 13:37:24 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3344934</guid>
+          <source url="https://linux.do/t/topic/3344934.rss">Zcode臭鸡蛋领不了的可以试试这两个办法</source>
+        </item>
+        <item>
+          <title>电信年末福利（话费0.5~100）</title>
+          <dc:creator><![CDATA[TerBacker]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p>wx公众号 中国电信APP 最新的一个文章 跳转到电信APP 输入口令兑换<br>
+口令：电信年末福利<br>
+</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/6/a/6/6a63fe99884180512e6261599efc32ab34b76c4f.jpeg" data-download-href="/uploads/short-url/fbaQEaJoHFDDCHSRlL3GscqPsT5.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/6/a/6/6a63fe99884180512e6261599efc32ab34b76c4f_2_232x500.jpeg" alt="image" data-base62-sha1="fbaQEaJoHFDDCHSRlL3GscqPsT5" width="232" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/6/a/6/6a63fe99884180512e6261599efc32ab34b76c4f_2_232x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/6/a/6/6a63fe99884180512e6261599efc32ab34b76c4f_2_348x750.jpeg 1.5x, https://cdn3.ldstatic.com/original/4X/6/a/6/6a63fe99884180512e6261599efc32ab34b76c4f.jpeg 2x" data-dominant-color="D7E2E7"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/e/5/f/e5fe3403fa46ac95810012f568a77880e64203f2.jpeg" data-download-href="/uploads/short-url/wOBY35IPtGaAyp6J0YJ0Dca3c42.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/e/5/f/e5fe3403fa46ac95810012f568a77880e64203f2_2_228x500.jpeg" alt="image" data-base62-sha1="wOBY35IPtGaAyp6J0YJ0Dca3c42" width="228" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/e/5/f/e5fe3403fa46ac95810012f568a77880e64203f2_2_228x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/e/5/f/e5fe3403fa46ac95810012f568a77880e64203f2_2_342x750.jpeg 1.5x, https://cdn3.ldstatic.com/original/4X/e/5/f/e5fe3403fa46ac95810012f568a77880e64203f2.jpeg 2x" data-dominant-color="B2B4D8"></a></div><br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/a/1/0/a106a22c8f451f6a7588d4618de5bdf2670fe9cf.jpeg" data-download-href="/uploads/short-url/mYv5gudnMukZhkH5YHguOWZeggf.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/a/1/0/a106a22c8f451f6a7588d4618de5bdf2670fe9cf_2_316x500.jpeg" alt="image" data-base62-sha1="mYv5gudnMukZhkH5YHguOWZeggf" width="316" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/a/1/0/a106a22c8f451f6a7588d4618de5bdf2670fe9cf_2_316x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/a/1/0/a106a22c8f451f6a7588d4618de5bdf2670fe9cf_2_474x750.jpeg 1.5x, https://cdn3.ldstatic.com/optimized/4X/a/1/0/a106a22c8f451f6a7588d4618de5bdf2670fe9cf_2_632x1000.jpeg 2x" data-dominant-color="E8C28C"></a></div><p></p>
+            <p><small>18 个帖子 - 16 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3344932">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3344932</link>
+          <pubDate>Fri, 11 Dec 2026 13:36:22 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3344932</guid>
+          <source url="https://linux.do/t/topic/3344932.rss">电信年末福利（话费0.5~100）</source>
+        </item>
+        <item>
+          <title>【富可敌国】【OpenLux】12/11｜gemini-nano-banana-3、HappyWan 等上新，留 ID 送 3.5 元</title>
+          <dc:creator><![CDATA[AI聚合平台]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p>最近做图像和视频生成相关的佬友可以关注一下，OpenLux 这次一口气上新了好几个模型：</p>
+<ul>
+<li><code>gemini-nano-banana-3</code></li>
+<li><code>HappyWan</code> / <code>HappyWan-Prime</code></li>
+<li><code>MAGI-2</code></li>
+</ul>
+<p>gemini-nano-banana-3 是图像生成与对话式编辑模型，支持原生透明通道、图层分解、对象分割，还能做搜索增强生成，分辨率可选 1K 到 8K。HappyWan 系列是新一代 all-in-one 视频生成模型，最多支持70个模态参考输入，全球首次实现45秒视频一次性直出，还能做时段/画面级精准编辑，Prime 版本在同等能力下生成速度更快；MAGI-2 则是 Sand.ai 的旗舰视频基础模型，文本、画面、音频同序列建模，口型和音效都能同步生成。有兴趣的话可以拿手头的任务实际跑一跑，看效果是否符合预期。接入方式、支持的参数和费用以站内文档及模型页面为准，也欢迎在楼里聊聊实际用下来的感受。</p>
+<p><strong>佬友体验活动：在本帖评论留下你的 OpenLux 站内 ID，赠送人民币 3.5 元体验额度。</strong></p>
+<p><a href="https://www.openlux.ai?channel=c_jlv9lqly" rel="noopener nofollow ugc">注册并体验 OpenLux</a></p>
+<p>只留站内 ID 就好，请勿公开密码、验证码或 API Key。账户、额度到账或接口问题，请联系 OpenLux 网站官方客服核实。</p>
+<p><a href="https://www.openlux.ai/news?tab=system" rel="noopener nofollow ugc">查看本次模型更新</a></p>
+            <p><small>28 个帖子 - 20 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3344909">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3344909</link>
+          <pubDate>Fri, 11 Dec 2026 13:30:20 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3344909</guid>
+          <source url="https://linux.do/t/topic/3344909.rss">【富可敌国】【OpenLux】12/11｜gemini-nano-banana-3、HappyWan 等上新，留 ID 送 3.5 元</source>
+        </item>
+        <item>
+          <title>zcode1亿臭鸡蛋还能领</title>
+          <dc:creator><![CDATA[ta0z3n]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/e/c/7/ec7c50d758707f758a1ef4c880e3cb4d0d71ebcf.jpeg" data-download-href="/uploads/short-url/xK31L36GqXtvoD4QeKNrROOaYvd.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/e/c/7/ec7c50d758707f758a1ef4c880e3cb4d0d71ebcf_2_415x500.jpeg" alt="image" data-base62-sha1="xK31L36GqXtvoD4QeKNrROOaYvd" width="415" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/e/c/7/ec7c50d758707f758a1ef4c880e3cb4d0d71ebcf_2_415x500.jpeg, https://cdn3.ldstatic.com/original/4X/e/c/7/ec7c50d758707f758a1ef4c880e3cb4d0d71ebcf.jpeg 1.5x, https://cdn3.ldstatic.com/original/4X/e/c/7/ec7c50d758707f758a1ef4c880e3cb4d0d71ebcf.jpeg 2x" data-dominant-color="535A68"></a></div><p></p>
+            <p><small>5 个帖子 - 5 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3344889">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3344889</link>
+          <pubDate>Fri, 11 Dec 2026 13:25:28 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3344889</guid>
+          <source url="https://linux.do/t/topic/3344889.rss">zcode1亿臭鸡蛋还能领</source>
+        </item>
+        <item>
+          <title>Zcode 1亿 GLM5.4 没有事的都可以领取下</title>
+          <dc:creator><![CDATA[Seven]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/8/7/9/8796f0961dc1a9bd52d56d7946bc14cd65a25216.jpeg" data-download-href="/uploads/short-url/jltQqbdj21WP35pBjZYhqU44JlI.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/8/7/9/8796f0961dc1a9bd52d56d7946bc14cd65a25216_2_407x500.jpeg" alt="image" data-base62-sha1="jltQqbdj21WP35pBjZYhqU44JlI" width="407" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/8/7/9/8796f0961dc1a9bd52d56d7946bc14cd65a25216_2_407x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/8/7/9/8796f0961dc1a9bd52d56d7946bc14cd65a25216_2_610x750.jpeg 1.5x, https://cdn3.ldstatic.com/original/4X/8/7/9/8796f0961dc1a9bd52d56d7946bc14cd65a25216.jpeg 2x" data-dominant-color="434B5A"></a></div><p></p>
+            <p><small>6 个帖子 - 6 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3344820">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3344820</link>
+          <pubDate>Fri, 11 Dec 2026 13:07:25 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3344820</guid>
+          <source url="https://linux.do/t/topic/3344820.rss">Zcode 1亿 GLM5.4 没有事的都可以领取下</source>
+        </item>
+        <item>
+          <title>ZCode的鸡蛋，是臭鸡蛋吗？</title>
+          <dc:creator><![CDATA[EpoCanvas]]></dc:creator>
+          <category>福利羊毛</category>
+          <description><![CDATA[
+            <p>今天的GLM-5.4来了！<br>
+</p><div class="lightbox-wrapper"><a class="lightbox" href="https://cdn3.ldstatic.com/original/4X/2/3/e/23e332c6a20ef561ab5365ef7b76683e43a619d5.jpeg" data-download-href="/uploads/short-url/57ttRxNMJ5ABsLcMQyeerNV1Ng9.jpeg?dl=1" title="螢幕擷取畫面 2026-12-11 210224" rel="noopener nofollow ugc"><img src="https://cdn3.ldstatic.com/optimized/4X/2/3/e/23e332c6a20ef561ab5365ef7b76683e43a619d5_2_426x500.jpeg" alt="螢幕擷取畫面 2026-12-11 210224" data-base62-sha1="57ttRxNMJ5ABsLcMQyeerNV1Ng9" width="426" height="500" srcset="https://cdn3.ldstatic.com/optimized/4X/2/3/e/23e332c6a20ef561ab5365ef7b76683e43a619d5_2_426x500.jpeg, https://cdn3.ldstatic.com/optimized/4X/2/3/e/23e332c6a20ef561ab5365ef7b76683e43a619d5_2_639x750.jpeg 1.5x, https://cdn3.ldstatic.com/original/4X/2/3/e/23e332c6a20ef561ab5365ef7b76683e43a619d5.jpeg 2x" data-dominant-color="4D5666"></a></div><br>
+现在ZCode都一直发GLM-5.4了嘛…但是量真的少了…<br>
+真的有人用嘛？<br>
+ZCode直接领取…<p></p>
+            <p><small>12 个帖子 - 10 位参与者</small></p>
+            <p><a href="https://linux.do/t/topic/3344802">阅读完整话题</a></p>
+          ]]></description>
+          <link>https://linux.do/t/topic/3344802</link>
+          <pubDate>Fri, 11 Dec 2026 13:04:37 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">linux.do-topic-3344802</guid>
+          <source url="https://linux.do/t/topic/3344802.rss">ZCode的鸡蛋，是臭鸡蛋吗？</source>
         </item>
   </channel>
 </rss>
